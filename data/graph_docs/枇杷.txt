@@ -1,0 +1,263 @@
+{
+  "nodes": [
+    {
+      "id": "Herb:枇杷",
+      "label": "Herb",
+      "properties": {
+        "name": "枇杷",
+        "entity_type": "中药材",
+        "medicinal_part": "果实",
+        "description": "枇杷为蔷薇科植物枇杷 Eriobotrya japonica (Thunb.) Lindl. 的果实。"
+      }
+    },
+    {
+      "id": "Plant:枇杷",
+      "label": "Plant",
+      "properties": {
+        "name": "枇杷",
+        "latin_name": "Eriobotrya japonica (Thunb.) Lindl.",
+        "synonym_latin_name": "Mespilus japonica Thunb.",
+        "plant_type": "常绿小乔木"
+      }
+    },
+    {
+      "id": "PlantFamily:蔷薇科",
+      "label": "PlantFamily",
+      "properties": {
+        "name": "蔷薇科"
+      }
+    },
+    {
+      "id": "Function:枇杷功效",
+      "label": "Function",
+      "properties": {
+        "name": "润肺，止渴，下气",
+        "items": [
+          "润肺",
+          "止渴",
+          "下气"
+        ]
+      }
+    },
+    {
+      "id": "Indication:枇杷主治",
+      "label": "Indication",
+      "properties": {
+        "name": "肺痿咳嗽吐血，衄血，燥渴，呕逆",
+        "items": [
+          "肺痿咳嗽吐血",
+          "衄血",
+          "燥渴",
+          "呕逆",
+          "肺热咳嗽",
+          "咯血",
+          "胃热呕逆",
+          "咳嗽吐痰",
+          "哮吼",
+          "小儿惊风发热"
+        ]
+      }
+    },
+    {
+      "id": "Usage:枇杷用法用量",
+      "label": "Usage",
+      "properties": {
+        "name": "枇杷用法用量",
+        "internal_use": "生食或煎汤，30-60g"
+      }
+    },
+    {
+      "id": "Precaution:枇杷注意事项",
+      "label": "Precaution",
+      "properties": {
+        "name": "枇杷注意事项",
+        "items": [
+          "多食助湿生痰",
+          "脾虚滑泄者忌服",
+          "未成熟而味酸者不宜多食",
+          "带生味酸者食之可能令人中满泄泻"
+        ],
+        "source": "《随息居饮食谱》《本经逢原》"
+      }
+    },
+    {
+      "id": "Population:枇杷慎忌人群",
+      "label": "Population",
+      "properties": {
+        "name": "枇杷慎忌人群",
+        "not_suitable_for": [
+          "脾虚滑泄者"
+        ],
+        "use_with_caution_for": [
+          "湿痰偏盛者",
+          "脾胃虚弱者",
+          "易中满泄泻者"
+        ]
+      }
+    },
+    {
+      "id": "ChemicalComponent:枇杷化学成分",
+      "label": "ChemicalComponent",
+      "properties": {
+        "name": "枇杷化学成分",
+        "items": [
+          "隐黄质",
+          "新-β-胡萝卜素",
+          "DL-乳酸",
+          "酒石酸",
+          "转化糖",
+          "蔗糖",
+          "游离枸橼酸",
+          "苹果酸",
+          "果胶",
+          "戊糖",
+          "琥珀酸",
+          "氧化酶",
+          "淀粉酶",
+          "苦杏仁酶",
+          "转化酶",
+          "六氢西红柿烃",
+          "顺式-新-β-胡萝卜素",
+          "β-胡萝卜素",
+          "γ-胡萝卜素",
+          "β-胡萝卜素氧化物",
+          "隐黄质5,6,5',6'-二氧化物",
+          "隐黄质5,6-环氧化物",
+          "隐黄质5,6,5',8'-二环氧化物",
+          "隐黄素",
+          "叶黄素",
+          "顺-叶黄素",
+          "异叶黄素",
+          "堇黄质",
+          "菊黄质",
+          "黄体呋喃素",
+          "新黄素"
+        ],
+        "detail": "果实含隐黄质、新-β-胡萝卜素、DL-乳酸、酒石酸等；未成熟果实含转化糖、蔗糖、游离枸橼酸、苹果酸；成熟果实含转化糖、蔗糖、苹果酸，此外尚含果胶、戊糖、琥珀酸、氧化酶、淀粉酶、苦杏仁酶及转化酶等。"
+      }
+    },
+    {
+      "id": "Compatibility:枇杷相关配伍",
+      "label": "Compatibility",
+      "properties": {
+        "name": "枇杷相关配伍",
+        "items": [
+          {
+            "pair": "冰糖",
+            "used_for": "肺热咳嗽",
+            "source": "《福建植物志》"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DietTherapy:枇杷药膳食疗",
+      "label": "DietTherapy",
+      "properties": {
+        "name": "枇杷药膳食疗",
+        "items": [
+          {
+            "name": "枇杷西米粥",
+            "materials": [
+              "枇杷6个",
+              "西米50克",
+              "白糖100克"
+            ],
+            "effect": "润肺止咳，止渴下气",
+            "suitable_for": "肺热咳嗽、咯血、衄血、胃热呕逆"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Population:枇杷适用人群",
+      "label": "Population",
+      "properties": {
+        "name": "枇杷适用人群",
+        "suitable_for": [
+          "肺痿咳嗽吐血者",
+          "衄血者",
+          "燥渴者",
+          "呕逆者",
+          "肺热咳嗽者",
+          "咯血者",
+          "胃热呕逆者"
+        ]
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "start_id": "Herb:枇杷",
+      "type": "SOURCE_PLANT",
+      "end_id": "Plant:枇杷",
+      "properties": {}
+    },
+    {
+      "start_id": "Plant:枇杷",
+      "type": "BELONGS_TO_FAMILY",
+      "end_id": "PlantFamily:蔷薇科",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:枇杷",
+      "type": "HAS_FUNCTION",
+      "end_id": "Function:枇杷功效",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:枇杷",
+      "type": "TREATS",
+      "end_id": "Indication:枇杷主治",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:枇杷",
+      "type": "HAS_USAGE",
+      "end_id": "Usage:枇杷用法用量",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:枇杷",
+      "type": "HAS_PRECAUTION",
+      "end_id": "Precaution:枇杷注意事项",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:枇杷",
+      "type": "NOT_SUITABLE_FOR",
+      "end_id": "Population:枇杷慎忌人群",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:枇杷",
+      "type": "CONTAINS_COMPONENT",
+      "end_id": "ChemicalComponent:枇杷化学成分",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:枇杷",
+      "type": "COMPATIBLE_WITH",
+      "end_id": "Compatibility:枇杷相关配伍",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:枇杷",
+      "type": "HAS_DIET_THERAPY",
+      "end_id": "DietTherapy:枇杷药膳食疗",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:枇杷",
+      "type": "SUITABLE_FOR",
+      "end_id": "Population:枇杷适用人群",
+      "properties": {}
+    }
+  ],
+  "text_chunk": {
+    "doc_id": "herb_枇杷",
+    "entity_name": "枇杷",
+    "chunk_type": "summary",
+    "content": "枇杷为蔷薇科植物枇杷 Eriobotrya japonica (Thunb.) Lindl. 的果实，具有润肺、止渴、下气的功效，主治肺痿咳嗽吐血、衄血、燥渴、呕逆等。枇杷可内服，常生食或煎汤，常用量30-60g。使用时需注意，多食可能助湿生痰，脾虚滑泄者忌服；《本经逢原》认为枇杷极熟时方有止渴、下气、润五脏之功，若带生味酸，可能助肝伐脾，令人中满泄泻。枇杷果实含隐黄质、新-β-胡萝卜素、DL-乳酸、酒石酸、转化糖、蔗糖、枸橼酸、苹果酸、果胶、戊糖、琥珀酸及多种酶类成分；果肉及果皮还含六氢西红柿烃、β-胡萝卜素、γ-胡萝卜素、叶黄素、堇黄质、新黄素等多种类胡萝卜素成分。临床配伍中，鲜枇杷肉可与冰糖同用，用于肺热咳嗽。药膳食疗中，枇杷西米粥可用于肺热咳嗽、咯血、衄血、胃热呕逆。枇杷果实成熟不一致，宜分次采收，采黄留青，采熟留生。"
+  }
+}

@@ -1,0 +1,394 @@
+{
+  "nodes": [
+    {
+      "id": "Herb:甘草片",
+      "label": "Herb",
+      "properties": {
+        "name": "甘草片",
+        "entity_type": "中药饮片",
+        "medicinal_part": "干燥根及根茎",
+        "processing_type": "炮制加工品",
+        "description": "甘草片是将豆科植物甘草、胀果甘草或光果甘草的干燥根及根茎，经净制、切制等炮制工艺制成的中药饮片。"
+      }
+    },
+    {
+      "id": "Plant:甘草",
+      "label": "Plant",
+      "properties": {
+        "name": "甘草",
+        "plant_type": "多年生草本"
+      }
+    },
+    {
+      "id": "Plant:胀果甘草",
+      "label": "Plant",
+      "properties": {
+        "name": "胀果甘草",
+        "plant_type": "多年生草本"
+      }
+    },
+    {
+      "id": "Plant:光果甘草",
+      "label": "Plant",
+      "properties": {
+        "name": "光果甘草",
+        "plant_type": "多年生草本"
+      }
+    },
+    {
+      "id": "PlantFamily:豆科",
+      "label": "PlantFamily",
+      "properties": {
+        "name": "豆科"
+      }
+    },
+    {
+      "id": "Function:甘草片功效",
+      "label": "Function",
+      "properties": {
+        "name": "补脾益气，清热解毒，祛痰止咳，缓急止痛，调和诸药",
+        "items": [
+          "补脾益气",
+          "清热解毒",
+          "祛痰止咳",
+          "缓急止痛",
+          "调和诸药"
+        ]
+      }
+    },
+    {
+      "id": "Indication:甘草片主治",
+      "label": "Indication",
+      "properties": {
+        "name": "脾胃虚弱，心气不足，咳嗽痰多，热毒疮疡，咽喉肿痛，脘腹挛急疼痛，四肢挛急疼痛",
+        "items": [
+          "脾胃虚弱",
+          "体倦乏力",
+          "食少便溏",
+          "心气不足",
+          "心悸",
+          "气短",
+          "脉结代",
+          "咳嗽痰多",
+          "风寒咳嗽",
+          "风热咳嗽",
+          "肺燥咳嗽",
+          "湿痰咳嗽",
+          "热毒疮疡",
+          "咽喉肿痛",
+          "脘腹挛急疼痛",
+          "四肢挛急疼痛"
+        ]
+      }
+    },
+    {
+      "id": "Usage:甘草片用法用量",
+      "label": "Usage",
+      "properties": {
+        "name": "甘草片用法用量",
+        "internal_use": "煎煮制成汤药后服用，常规用量2-10g；亦可入丸、散等制剂使用",
+        "instruction": "具体用量需结合患者病情、体质等因素，应严格按照医生处方规定剂量使用。"
+      }
+    },
+    {
+      "id": "Precaution:甘草片注意事项",
+      "label": "Precaution",
+      "properties": {
+        "name": "甘草片注意事项",
+        "items": [
+          "不建议长期或过量服用",
+          "长期大量服用可导致浮肿、血压升高、钠潴留、血钾降低等不良反应",
+          "必须长期或大量服用者应监测血压、血钾",
+          "各种水肿患者慎用",
+          "肾病患者慎用",
+          "高血压患者慎用",
+          "低血钾患者慎用",
+          "充血性心力衰竭患者慎用",
+          "孕妇、哺乳期女性及儿童使用前应咨询医生",
+          "儿童用药需成人全程监护",
+          "不宜与海藻、京大戟、红大戟、甘遂、芫花配伍",
+          "不宜与阿司匹林联用",
+          "不宜与强心苷类药物如洋地黄、地高辛等联用",
+          "不宜与降糖药如胰岛素、甲磺丁脲、苯乙双胍等合用",
+          "不宜与奎宁、利血平、麻黄素等多元环碱性强的生物碱合用",
+          "不宜与呋塞米、噻嗪类、保泰松等药物联用",
+          "不宜与降压药利血平、降压灵长期联用",
+          "不宜与水合氯醛同用",
+          "不宜与肾上腺皮质激素药合用",
+          "不宜与猪肉、菘菜、鲫鱼、鲤鱼、鲢鱼及海菜、海带、海藻、海鳗鱼等同食"
+        ],
+        "adverse_reactions": [
+          "假性醛固酮增多症",
+          "高血压",
+          "低钾血症",
+          "肾小管功能障碍",
+          "低血浆肾素",
+          "水肿",
+          "肌肉酸痛或麻木",
+          "血压升高",
+          "心悸气短",
+          "心律失常",
+          "腹泻等胃肠道不良反应"
+        ]
+      }
+    },
+    {
+      "id": "Population:甘草片慎忌人群",
+      "label": "Population",
+      "properties": {
+        "name": "甘草片慎忌人群",
+        "use_with_caution_for": [
+          "各种水肿患者",
+          "肾病患者",
+          "高血压患者",
+          "低血钾患者",
+          "充血性心力衰竭患者",
+          "孕妇",
+          "哺乳期女性",
+          "儿童",
+          "需长期大量服用者",
+          "慢性胃炎患者",
+          "消化性溃疡患者",
+          "糖尿病患者",
+          "需服用强心苷类药物者",
+          "需服用降糖药者",
+          "需服用降压药者",
+          "需服用肾上腺皮质激素药者"
+        ]
+      }
+    },
+    {
+      "id": "ChemicalComponent:甘草片化学成分",
+      "label": "ChemicalComponent",
+      "properties": {
+        "name": "甘草片化学成分",
+        "items": [
+          "三萜皂苷类成分",
+          "甘草酸",
+          "乌拉尔甘草皂苷A",
+          "乌拉尔甘草皂苷B",
+          "22-乙酰光果甘草酸",
+          "黄酮类成分",
+          "甘草苷元",
+          "甘草苷",
+          "异甘草苷",
+          "异甘草苷元",
+          "新甘草苷",
+          "新异甘草苷",
+          "甘草西定",
+          "香豆素类成分",
+          "甘草香豆素",
+          "甘草酚",
+          "异甘草酚",
+          "新甘草酚",
+          "生物碱类成分",
+          "5,6,7,8-四氢-4-甲基喹啉",
+          "5,6,7,8-四氢-2,4-二甲基喹啉",
+          "多糖",
+          "甘草葡聚糖GBW",
+          "甘草多糖UA",
+          "甘草多糖UB",
+          "甘草多糖UC"
+        ],
+        "category": [
+          "三萜皂苷类成分",
+          "黄酮类成分",
+          "香豆素类成分",
+          "生物碱类成分",
+          "多糖"
+        ]
+      }
+    },
+    {
+      "id": "PharmacologicalEffect:甘草片药理作用",
+      "label": "PharmacologicalEffect",
+      "properties": {
+        "name": "甘草片药理作用",
+        "items": [
+          "抗消化道溃疡",
+          "调节胃肠功能",
+          "调节免疫",
+          "抗心肌缺血",
+          "止咳",
+          "平喘",
+          "祛痰",
+          "抗炎",
+          "镇痛",
+          "解毒",
+          "抗肝损伤"
+        ]
+      }
+    },
+    {
+      "id": "Meridian:甘草片归经",
+      "label": "Meridian",
+      "properties": {
+        "name": "心、肺、脾、胃经",
+        "items": [
+          "心经",
+          "肺经",
+          "脾经",
+          "胃经"
+        ]
+      }
+    },
+    {
+      "id": "Taste:甘",
+      "label": "Taste",
+      "properties": {
+        "name": "甘"
+      }
+    },
+    {
+      "id": "Nature:偏凉",
+      "label": "Nature",
+      "properties": {
+        "name": "偏凉"
+      }
+    },
+    {
+      "id": "Compatibility:甘草片常用配伍",
+      "label": "Compatibility",
+      "properties": {
+        "name": "甘草片常用配伍",
+        "items": [
+          {
+            "pair": "人参",
+            "effect": "增强益气健脾作用",
+            "used_for": "心脾两虚证"
+          },
+          {
+            "pair": "白芍",
+            "effect": "甘酸化阴，敛阴养血，缓急止痛",
+            "used_for": "气血不和所致的腹痛、筋脉挛急"
+          },
+          {
+            "pair": "蒲公英",
+            "effect": "增强清热解毒作用",
+            "used_for": "疮痈肿毒、外伤疮口红肿"
+          },
+          {
+            "pair": "附子",
+            "effect": "缓和附子毒性，调和药性",
+            "used_for": "保障附子配伍用药安全"
+          },
+          {
+            "pair": "人参、白术",
+            "effect": "补气健脾",
+            "used_for": "脾胃虚弱所致的体倦乏力、食少便溏"
+          }
+        ]
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "start_id": "Herb:甘草片",
+      "type": "SOURCE_PLANT",
+      "end_id": "Plant:甘草",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:甘草片",
+      "type": "SOURCE_PLANT",
+      "end_id": "Plant:胀果甘草",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:甘草片",
+      "type": "SOURCE_PLANT",
+      "end_id": "Plant:光果甘草",
+      "properties": {}
+    },
+    {
+      "start_id": "Plant:甘草",
+      "type": "BELONGS_TO_FAMILY",
+      "end_id": "PlantFamily:豆科",
+      "properties": {}
+    },
+    {
+      "start_id": "Plant:胀果甘草",
+      "type": "BELONGS_TO_FAMILY",
+      "end_id": "PlantFamily:豆科",
+      "properties": {}
+    },
+    {
+      "start_id": "Plant:光果甘草",
+      "type": "BELONGS_TO_FAMILY",
+      "end_id": "PlantFamily:豆科",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:甘草片",
+      "type": "HAS_FUNCTION",
+      "end_id": "Function:甘草片功效",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:甘草片",
+      "type": "TREATS",
+      "end_id": "Indication:甘草片主治",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:甘草片",
+      "type": "HAS_USAGE",
+      "end_id": "Usage:甘草片用法用量",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:甘草片",
+      "type": "HAS_PRECAUTION",
+      "end_id": "Precaution:甘草片注意事项",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:甘草片",
+      "type": "USE_WITH_CAUTION_FOR",
+      "end_id": "Population:甘草片慎忌人群",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:甘草片",
+      "type": "CONTAINS_COMPONENT",
+      "end_id": "ChemicalComponent:甘草片化学成分",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:甘草片",
+      "type": "HAS_PHARMACOLOGICAL_EFFECT",
+      "end_id": "PharmacologicalEffect:甘草片药理作用",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:甘草片",
+      "type": "ENTERS_MERIDIAN",
+      "end_id": "Meridian:甘草片归经",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:甘草片",
+      "type": "HAS_TASTE",
+      "end_id": "Taste:甘",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:甘草片",
+      "type": "HAS_NATURE",
+      "end_id": "Nature:偏凉",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:甘草片",
+      "type": "COMPATIBLE_WITH",
+      "end_id": "Compatibility:甘草片常用配伍",
+      "properties": {}
+    }
+  ],
+  "text_chunk": {
+    "doc_id": "herb_甘草片",
+    "entity_name": "甘草片",
+    "chunk_type": "summary",
+    "content": "甘草片是将豆科植物甘草、胀果甘草或光果甘草的干燥根及根茎，经净制、切制等炮制工艺制成的中药饮片。传统医学认为，甘草片味甘，性偏凉，归心、肺、脾、胃经，具有补脾益气、清热解毒、祛痰止咳、缓急止痛、调和诸药的功效，临床常用于脾胃虚弱、心气不足、咳嗽痰多、热毒疮疡、咽喉肿痛、脘腹或四肢挛急疼痛等。甘草片常规用量为2-10g，可煎煮制成汤药服用，也可入丸、散等制剂。长期大量服用甘草片可导致浮肿、血压升高、钠潴留、血钾降低等不良反应，水肿、肾病、高血压、低血钾、充血性心力衰竭患者应慎用，孕妇、哺乳期女性和儿童使用前应咨询医生。甘草片不宜与海藻、京大戟、红大戟、甘遂、芫花配伍，也不宜与阿司匹林、强心苷类药物、降糖药、部分降压药、肾上腺皮质激素药等合用。甘草片含有三萜皂苷类、黄酮类、香豆素类、生物碱类及多糖等成分，现代药理研究发现其具有抗消化道溃疡、调节胃肠功能、调节免疫、抗心肌缺血、止咳平喘祛痰、抗炎、镇痛、解毒及抗肝损伤等作用。临床配伍中，甘草片可配人参以增强益气健脾作用，配白芍以缓急止痛，配蒲公英以增强清热解毒作用，配附子可缓和附子毒性并调和药性。"
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "nodes": [
+    {
+      "id": "Herb:秋葵",
+      "label": "Herb",
+      "properties": {
+        "name": "秋葵",
+        "entity_type": "中药材",
+        "medicinal_part": "根、叶、花或种子",
+        "description": "秋葵为锦葵科植物咖啡黄葵 Abelmoschus esculentus（L.）Moench 的根、叶、花或种子，原产于印度，我国多地引入栽培。"
+      }
+    },
+    {
+      "id": "Plant:咖啡黄葵",
+      "label": "Plant",
+      "properties": {
+        "name": "咖啡黄葵",
+        "aliases": [
+          "黄秋葵",
+          "羊角豆",
+          "咖啡葵",
+          "木丝瓜",
+          "越南芝麻"
+        ],
+        "latin_name": "Abelmoschus esculentus（L.）Moench",
+        "synonym_latin_name": "Hibiscus esculentus L.",
+        "plant_type": "一年生草本"
+      }
+    },
+    {
+      "id": "PlantFamily:锦葵科",
+      "label": "PlantFamily",
+      "properties": {
+        "name": "锦葵科"
+      }
+    },
+    {
+      "id": "Function:秋葵功效",
+      "label": "Function",
+      "properties": {
+        "name": "利咽，通淋，下乳，调经",
+        "items": [
+          "利咽",
+          "通淋",
+          "下乳",
+          "调经"
+        ]
+      }
+    },
+    {
+      "id": "Indication:秋葵主治",
+      "label": "Indication",
+      "properties": {
+        "name": "咽喉肿痛，小便淋涩，产后乳汁稀少，月经不调",
+        "items": [
+          "咽喉肿痛",
+          "小便淋涩",
+          "产后乳汁稀少",
+          "月经不调",
+          "咽喉热痛",
+          "热淋涩痛",
+          "淋病",
+          "小便困难"
+        ]
+      }
+    },
+    {
+      "id": "Usage:秋葵用法用量",
+      "label": "Usage",
+      "properties": {
+        "name": "秋葵用法用量",
+        "internal_use": "煎汤，9-15g"
+      }
+    },
+    {
+      "id": "Precaution:秋葵注意事项",
+      "label": "Precaution",
+      "properties": {
+        "name": "秋葵注意事项",
+        "items": [
+          "脾胃虚寒者不宜用"
+        ]
+      }
+    },
+    {
+      "id": "Population:秋葵慎忌人群",
+      "label": "Population",
+      "properties": {
+        "name": "秋葵慎忌人群",
+        "not_suitable_for": [
+          "脾胃虚寒者"
+        ]
+      }
+    },
+    {
+      "id": "PharmacologicalEffect:秋葵药理作用",
+      "label": "PharmacologicalEffect",
+      "properties": {
+        "name": "秋葵药理作用",
+        "items": [
+          "保护皮肤",
+          "助消化健胃",
+          "理肠胃",
+          "清肝毒",
+          "壮阳健肾",
+          "增强人体免疫功能"
+        ]
+      }
+    },
+    {
+      "id": "Compatibility:秋葵相关配伍",
+      "label": "Compatibility",
+      "properties": {
+        "name": "秋葵相关配伍",
+        "items": [
+          {
+            "pair": "辛夷花、薄荷",
+            "used_for": "咽喉热痛",
+            "source": "《新编中草药图谱及经典配方2》"
+          },
+          {
+            "pair": "白茅根、车前草",
+            "used_for": "热淋涩痛",
+            "source": "《新编中草药图谱及经典配方2》"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Population:秋葵适用人群",
+      "label": "Population",
+      "properties": {
+        "name": "秋葵适用人群",
+        "suitable_for": [
+          "咽喉肿痛者",
+          "小便淋涩者",
+          "产后乳汁稀少者",
+          "月经不调者",
+          "咽喉热痛者",
+          "热淋涩痛者",
+          "小便困难者"
+        ]
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "start_id": "Herb:秋葵",
+      "type": "SOURCE_PLANT",
+      "end_id": "Plant:咖啡黄葵",
+      "properties": {}
+    },
+    {
+      "start_id": "Plant:咖啡黄葵",
+      "type": "BELONGS_TO_FAMILY",
+      "end_id": "PlantFamily:锦葵科",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:秋葵",
+      "type": "HAS_FUNCTION",
+      "end_id": "Function:秋葵功效",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:秋葵",
+      "type": "TREATS",
+      "end_id": "Indication:秋葵主治",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:秋葵",
+      "type": "HAS_USAGE",
+      "end_id": "Usage:秋葵用法用量",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:秋葵",
+      "type": "HAS_PRECAUTION",
+      "end_id": "Precaution:秋葵注意事项",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:秋葵",
+      "type": "NOT_SUITABLE_FOR",
+      "end_id": "Population:秋葵慎忌人群",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:秋葵",
+      "type": "HAS_PHARMACOLOGICAL_EFFECT",
+      "end_id": "PharmacologicalEffect:秋葵药理作用",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:秋葵",
+      "type": "COMPATIBLE_WITH",
+      "end_id": "Compatibility:秋葵相关配伍",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:秋葵",
+      "type": "SUITABLE_FOR",
+      "end_id": "Population:秋葵适用人群",
+      "properties": {}
+    }
+  ],
+  "text_chunk": {
+    "doc_id": "herb_秋葵",
+    "entity_name": "秋葵",
+    "chunk_type": "summary",
+    "content": "秋葵为锦葵科植物咖啡黄葵 Abelmoschus esculentus（L.）Moench 的根、叶、花或种子，原产于印度，我国河北、山东、江苏、浙江、福建、台湾、湖北、湖南、广东、海南、广西和云南等地引入栽培。秋葵具有利咽、通淋、下乳、调经的功效，常用于咽喉肿痛、小便淋涩、产后乳汁稀少、月经不调。内服多煎汤，常用量9-15g。注意事项为脾胃虚寒者不宜用。药理作用方面，常食秋葵有保护皮肤、助消化健胃、理肠胃、清肝毒、壮阳健肾、增强人体免疫功能等作用。临床配伍中，秋葵花可与辛夷花、薄荷同用，用于咽喉热痛；秋葵根可与白茅根、车前草同用，用于热淋涩痛。秋葵根于11月至次年2月前挖取，叶于9-10月采收，花于6-8月采摘，种子于9-10月果成熟时采摘。"
+  }
+}

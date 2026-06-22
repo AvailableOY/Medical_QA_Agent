@@ -1,0 +1,203 @@
+{
+  "nodes": [
+    {
+      "id": "Herb:柚",
+      "label": "Herb",
+      "properties": {
+        "name": "柚",
+        "entity_type": "中药材",
+        "medicinal_part": "果实",
+        "description": "柚为芸香科植物柚的果实，果实成熟时采收，鲜用。"
+      }
+    },
+    {
+      "id": "Plant:柚",
+      "label": "Plant",
+      "properties": {
+        "name": "柚",
+        "aliases": [
+          "香抛",
+          "四季抛",
+          "沙田柚",
+          "香柚"
+        ],
+        "plant_type": "乔木"
+      }
+    },
+    {
+      "id": "PlantFamily:芸香科",
+      "label": "PlantFamily",
+      "properties": {
+        "name": "芸香科"
+      }
+    },
+    {
+      "id": "Function:柚功效",
+      "label": "Function",
+      "properties": {
+        "name": "消食，化痰，醒酒",
+        "items": [
+          "消食",
+          "化痰",
+          "醒酒"
+        ]
+      }
+    },
+    {
+      "id": "Indication:柚主治",
+      "label": "Indication",
+      "properties": {
+        "name": "饮食积滞，食欲不振，醉酒",
+        "items": [
+          "饮食积滞",
+          "食欲不振",
+          "醉酒",
+          "痰气咳嗽"
+        ]
+      }
+    },
+    {
+      "id": "Usage:柚用法用量",
+      "label": "Usage",
+      "properties": {
+        "name": "柚用法用量",
+        "internal_use": "适量，生食"
+      }
+    },
+    {
+      "id": "Precaution:柚注意事项",
+      "label": "Precaution",
+      "properties": {
+        "name": "柚注意事项",
+        "items": [
+          "建议不超过200g",
+          "服药期间禁止食用",
+          "痛经者不宜食用",
+          "体虚寒者应少食"
+        ]
+      }
+    },
+    {
+      "id": "Population:柚慎忌人群",
+      "label": "Population",
+      "properties": {
+        "name": "柚慎忌人群",
+        "not_suitable_for": [
+          "服药期间人群",
+          "痛经者"
+        ],
+        "use_with_caution_for": [
+          "体虚寒者",
+          "需大量食用者"
+        ]
+      }
+    },
+    {
+      "id": "PharmacologicalEffect:柚药理作用",
+      "label": "PharmacologicalEffect",
+      "properties": {
+        "name": "柚药理作用",
+        "items": [
+          "抗菌消炎",
+          "降低血糖"
+        ]
+      }
+    },
+    {
+      "id": "Compatibility:柚相关配伍",
+      "label": "Compatibility",
+      "properties": {
+        "name": "柚相关配伍",
+        "items": [
+          {
+            "pair": "酒、蜜",
+            "used_for": "痰气咳嗽",
+            "source": "《纲目》",
+            "detail": "用香栾去核切，砂瓶内浸酒，封固一夜，煮烂，蜜拌匀，时时含咽。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Population:柚适用人群",
+      "label": "Population",
+      "properties": {
+        "name": "柚适用人群",
+        "suitable_for": [
+          "饮食积滞者",
+          "食欲不振者",
+          "醉酒者",
+          "痰气咳嗽者"
+        ]
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "start_id": "Herb:柚",
+      "type": "SOURCE_PLANT",
+      "end_id": "Plant:柚",
+      "properties": {}
+    },
+    {
+      "start_id": "Plant:柚",
+      "type": "BELONGS_TO_FAMILY",
+      "end_id": "PlantFamily:芸香科",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:柚",
+      "type": "HAS_FUNCTION",
+      "end_id": "Function:柚功效",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:柚",
+      "type": "TREATS",
+      "end_id": "Indication:柚主治",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:柚",
+      "type": "HAS_USAGE",
+      "end_id": "Usage:柚用法用量",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:柚",
+      "type": "HAS_PRECAUTION",
+      "end_id": "Precaution:柚注意事项",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:柚",
+      "type": "NOT_SUITABLE_FOR",
+      "end_id": "Population:柚慎忌人群",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:柚",
+      "type": "HAS_PHARMACOLOGICAL_EFFECT",
+      "end_id": "PharmacologicalEffect:柚药理作用",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:柚",
+      "type": "COMPATIBLE_WITH",
+      "end_id": "Compatibility:柚相关配伍",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:柚",
+      "type": "SUITABLE_FOR",
+      "end_id": "Population:柚适用人群",
+      "properties": {}
+    }
+  ],
+  "text_chunk": {
+    "doc_id": "herb_柚",
+    "entity_name": "柚",
+    "chunk_type": "summary",
+    "content": "柚为芸香科植物柚的果实，又名香抛、四季抛、沙田柚、香柚。柚具有消食、化痰、醒酒的功效，主治饮食积滞、食欲不振、醉酒，也可用于痰气咳嗽。用法为内服适量，生食。注意事项包括建议食用不超过200g，服药期间禁止食用，痛经者不宜食用，体虚寒者应少食。药理作用方面，柚具有抗菌消炎、降低血糖作用。临床配伍中，治痰气咳嗽可用香栾去核切，砂瓶内浸酒，封固一夜，煮烂后以蜜拌匀，时时含咽。柚于10-11月果实成熟时采收，鲜用。柚为乔木，分布于浙江、江西、福建、台湾、湖北、湖南、广东、广西、四川、贵州、云南等地，多栽培于丘陵或低山地带。"
+  }
+}

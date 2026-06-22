@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Django / local database
+db.sqlite3
+*.sqlite3
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+mcp_debug.log
+mcp_tools_debug.log
+
+# Local vector database and generated indexes
+data/chroma_child_db/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

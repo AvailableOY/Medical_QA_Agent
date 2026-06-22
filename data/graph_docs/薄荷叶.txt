@@ -1,0 +1,293 @@
+{
+  "nodes": [
+    {
+      "id": "Herb:薄荷叶",
+      "label": "Herb",
+      "properties": {
+        "name": "薄荷叶",
+        "entity_type": "中药材",
+        "medicinal_part": "叶",
+        "description": "薄荷叶为唇形科植物薄荷或家薄荷的叶。"
+      }
+    },
+    {
+      "id": "Plant:薄荷",
+      "label": "Plant",
+      "properties": {
+        "name": "薄荷"
+      }
+    },
+    {
+      "id": "Plant:家薄荷",
+      "label": "Plant",
+      "properties": {
+        "name": "家薄荷"
+      }
+    },
+    {
+      "id": "PlantFamily:唇形科",
+      "label": "PlantFamily",
+      "properties": {
+        "name": "唇形科"
+      }
+    },
+    {
+      "id": "Function:薄荷叶功效",
+      "label": "Function",
+      "properties": {
+        "name": "疏风，散热，辟秽，解毒",
+        "items": ["疏风", "散热", "辟秽", "解毒"]
+      }
+    },
+    {
+      "id": "Indication:薄荷叶主治",
+      "label": "Indication",
+      "properties": {
+        "name": "外感风热，头痛，目赤，咽喉肿痛，食滞气胀，口疮，牙痛，疮疥，瘾疹",
+        "items": [
+          "外感风热",
+          "头痛",
+          "目赤",
+          "咽喉肿痛",
+          "食滞气胀",
+          "口疮",
+          "牙痛",
+          "疮疥",
+          "瘾疹"
+        ]
+      }
+    },
+    {
+      "id": "Usage:薄荷叶用法用量",
+      "label": "Usage",
+      "properties": {
+        "name": "薄荷叶用法用量",
+        "internal_use": "煎汤，3-6g，不可久煎，宜后下；或入丸、散",
+        "external_use": "适量，煎水洗或捣汁涂敷"
+      }
+    },
+    {
+      "id": "Precaution:薄荷叶注意事项",
+      "label": "Precaution",
+      "properties": {
+        "name": "薄荷叶注意事项",
+        "items": [
+          "需经专业中医辨证后使用",
+          "病人新瘥勿服",
+          "肺虚寒咳嗽无热者勿服",
+          "阴虚发热者勿服",
+          "血虚头痛者慎用",
+          "小儿身热由于伤食者不可用",
+          "小儿身热因于疳积者不可用",
+          "气虚痘疮初起身热者慎用"
+        ]
+      }
+    },
+    {
+      "id": "Population:薄荷叶慎忌人群",
+      "label": "Population",
+      "properties": {
+        "name": "薄荷叶慎忌人群",
+        "not_suitable_for": [
+          "病人新瘥者",
+          "肺虚寒咳嗽无热者",
+          "阴虚发热者",
+          "小儿身热由于伤食者",
+          "小儿身热因于疳积者"
+        ],
+        "use_with_caution_for": [
+          "血虚头痛者",
+          "气虚痘疮初起身热者"
+        ]
+      }
+    },
+    {
+      "id": "ChemicalComponent:薄荷叶化学成分",
+      "label": "ChemicalComponent",
+      "properties": {
+        "name": "薄荷叶化学成分",
+        "items": [
+          "挥发油",
+          "薄荷醇",
+          "薄荷酮",
+          "乙酸薄荷酯",
+          "莰烯",
+          "柠檬烯",
+          "异薄荷酮",
+          "蒎烯",
+          "薄荷烯酮",
+          "树脂",
+          "鞣质",
+          "迷迭香酸",
+          "总黄酮类"
+        ],
+        "detail": "新鲜叶含挥发油0.8-1%，干茎叶含1.3-2%。油中主成分为薄荷醇，含量约77-78%；其次为薄荷酮，含量为8-12%。"
+      }
+    },
+    {
+      "id": "PharmacologicalEffect:薄荷叶药理作用",
+      "label": "PharmacologicalEffect",
+      "properties": {
+        "name": "薄荷叶药理作用",
+        "items": [
+          "局部缓解头痛",
+          "局部缓解神经痛",
+          "缓解瘙痒",
+          "解痉",
+          "防腐",
+          "促进呼吸道分泌",
+          "利胆"
+        ],
+        "detail": "薄荷醇局部应用可缓解头痛、神经痛、瘙痒等；薄荷精油对离体小肠有解痉作用；薄荷醇酒精溶液有防腐作用；对呼吸道炎症可能有一定治疗作用。"
+      }
+    },
+    {
+      "id": "Taste:辛",
+      "label": "Taste",
+      "properties": {
+        "name": "辛"
+      }
+    },
+    {
+      "id": "Nature:凉",
+      "label": "Nature",
+      "properties": {
+        "name": "凉"
+      }
+    },
+    {
+      "id": "Meridian:薄荷叶归经",
+      "label": "Meridian",
+      "properties": {
+        "name": "肝经，肺经",
+        "items": ["肝经", "肺经"],
+        "source_note": "相关论述中提到薄荷功专入肝与肺。"
+      }
+    },
+    {
+      "id": "Compatibility:薄荷叶常用配伍",
+      "label": "Compatibility",
+      "properties": {
+        "name": "薄荷叶常用配伍",
+        "items": [
+          {
+            "pair": "荆芥、桑叶、菊花、牛蒡子",
+            "used_for": "风热表症、身不出汗、头痛目赤"
+          },
+          {
+            "pair": "紫苏、羌活",
+            "used_for": "风寒感冒、身不出汗"
+          },
+          {
+            "pair": "牛蒡子、马勃、甘草",
+            "used_for": "风热咽痛、咽喉红肿热痛"
+          },
+          {
+            "pair": "荆芥、牛蒡子、蝉衣",
+            "used_for": "麻疹透发"
+          }
+        ]
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "start_id": "Herb:薄荷叶",
+      "type": "SOURCE_PLANT",
+      "end_id": "Plant:薄荷",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:薄荷叶",
+      "type": "SOURCE_PLANT",
+      "end_id": "Plant:家薄荷",
+      "properties": {}
+    },
+    {
+      "start_id": "Plant:薄荷",
+      "type": "BELONGS_TO_FAMILY",
+      "end_id": "PlantFamily:唇形科",
+      "properties": {}
+    },
+    {
+      "start_id": "Plant:家薄荷",
+      "type": "BELONGS_TO_FAMILY",
+      "end_id": "PlantFamily:唇形科",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:薄荷叶",
+      "type": "HAS_FUNCTION",
+      "end_id": "Function:薄荷叶功效",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:薄荷叶",
+      "type": "TREATS",
+      "end_id": "Indication:薄荷叶主治",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:薄荷叶",
+      "type": "HAS_USAGE",
+      "end_id": "Usage:薄荷叶用法用量",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:薄荷叶",
+      "type": "HAS_PRECAUTION",
+      "end_id": "Precaution:薄荷叶注意事项",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:薄荷叶",
+      "type": "NOT_SUITABLE_FOR",
+      "end_id": "Population:薄荷叶慎忌人群",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:薄荷叶",
+      "type": "CONTAINS_COMPONENT",
+      "end_id": "ChemicalComponent:薄荷叶化学成分",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:薄荷叶",
+      "type": "HAS_PHARMACOLOGICAL_EFFECT",
+      "end_id": "PharmacologicalEffect:薄荷叶药理作用",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:薄荷叶",
+      "type": "HAS_TASTE",
+      "end_id": "Taste:辛",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:薄荷叶",
+      "type": "HAS_NATURE",
+      "end_id": "Nature:凉",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:薄荷叶",
+      "type": "ENTERS_MERIDIAN",
+      "end_id": "Meridian:薄荷叶归经",
+      "properties": {
+        "source_note": "原文未在基础信息中直接列出归经，此处依据相关论述抽取。"
+      }
+    },
+    {
+      "start_id": "Herb:薄荷叶",
+      "type": "COMPATIBLE_WITH",
+      "end_id": "Compatibility:薄荷叶常用配伍",
+      "properties": {}
+    }
+  ],
+  "text_chunk": {
+    "doc_id": "herb_薄荷叶",
+    "entity_name": "薄荷叶",
+    "chunk_type": "summary",
+    "content": "薄荷叶为唇形科植物薄荷或家薄荷的叶。薄荷分布于华北、华东、华南、华中及西南各地，家薄荷全国各地多有栽培。薄荷叶具有疏风、散热、辟秽、解毒的功效，主治外感风热、头痛、目赤、咽喉肿痛、食滞气胀、口疮、牙痛、疮疥、瘾疹。内服可煎汤，常用量3-6g，不可久煎，宜后下，或入丸、散；外用适量，可煎水洗或捣汁涂敷。其化学成分主要包括挥发油、薄荷醇、薄荷酮、乙酸薄荷酯、莰烯、柠檬烯、异薄荷酮、蒎烯、薄荷烯酮、树脂、鞣质、迷迭香酸等。药理作用方面，薄荷醇局部应用可缓解头痛、神经痛、瘙痒等，薄荷精油具有解痉作用，薄荷醇酒精溶液有防腐作用，并可能通过促进呼吸道分泌对呼吸道炎症产生一定作用。临床配伍中，薄荷常与荆芥、桑叶、菊花、牛蒡子等用于风热表症、头痛目赤等；与牛蒡子、马勃、甘草等用于风热咽痛；与荆芥、牛蒡子、蝉衣等用于助麻疹透发。使用时应经中医师辨证，病人新瘥者、肺虚寒咳嗽无热者、阴虚发热者等不宜盲目使用。"
+  }
+}

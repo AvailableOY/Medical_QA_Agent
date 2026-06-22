@@ -1,0 +1,277 @@
+{
+  "nodes": [
+    {
+      "id": "Herb:杨梅",
+      "label": "Herb",
+      "properties": {
+        "name": "杨梅",
+        "entity_type": "中药材",
+        "medicinal_part": "果实",
+        "description": "杨梅为杨梅科杨梅 Myrica rubra (Lour.) Siebold et Zucc. 的果实。"
+      }
+    },
+    {
+      "id": "Plant:杨梅",
+      "label": "Plant",
+      "properties": {
+        "name": "杨梅",
+        "latin_name": "Myrica rubra (Lour.) Siebold et Zucc.",
+        "plant_type": "常绿乔木"
+      }
+    },
+    {
+      "id": "PlantFamily:杨梅科",
+      "label": "PlantFamily",
+      "properties": {
+        "name": "杨梅科"
+      }
+    },
+    {
+      "id": "Function:杨梅功效",
+      "label": "Function",
+      "properties": {
+        "name": "生津解烦，和中消食，解酒，涩肠，止血",
+        "items": [
+          "生津解烦",
+          "和中消食",
+          "解酒",
+          "涩肠",
+          "止血"
+        ]
+      }
+    },
+    {
+      "id": "Indication:杨梅主治",
+      "label": "Indication",
+      "properties": {
+        "name": "烦渴，呕吐，呃逆，胃痛，食欲不振，食积腹痛，饮酒过度，腹泻，痢疾，衄血，头痛，跌打损伤，骨折，烫火伤",
+        "items": [
+          "烦渴",
+          "呕吐",
+          "呃逆",
+          "胃痛",
+          "食欲不振",
+          "食积腹痛",
+          "饮酒过度",
+          "腹泻",
+          "痢疾",
+          "衄血",
+          "头痛",
+          "跌打损伤",
+          "骨折",
+          "烫火伤",
+          "口腔咽喉炎症",
+          "心胃气痛",
+          "霍乱"
+        ]
+      }
+    },
+    {
+      "id": "Usage:杨梅用法用量",
+      "label": "Usage",
+      "properties": {
+        "name": "杨梅用法用量",
+        "internal_use": "煎汤，15-30g；或烧灰；或盐藏",
+        "external_use": "适量，烧灰涂敷"
+      }
+    },
+    {
+      "id": "Precaution:杨梅注意事项",
+      "label": "Precaution",
+      "properties": {
+        "name": "杨梅注意事项",
+        "items": [
+          "不可多食，多食可能损齿及筋",
+          "忌生葱",
+          "多食令人发热",
+          "血热火旺者不宜多食",
+          "多食可能发疮致痰"
+        ],
+        "source": "孟诜、《日华子本草》、《开宝本草》、《本经逢原》、《本草从新》"
+      }
+    },
+    {
+      "id": "Population:杨梅慎忌人群",
+      "label": "Population",
+      "properties": {
+        "name": "杨梅慎忌人群",
+        "use_with_caution_for": [
+          "血热火旺者",
+          "易发热者",
+          "痰湿偏盛者",
+          "牙齿筋骨不适者",
+          "需大量食用者"
+        ],
+        "not_suitable_for": [
+          "需同食生葱者"
+        ]
+      }
+    },
+    {
+      "id": "ChemicalComponent:杨梅化学成分",
+      "label": "ChemicalComponent",
+      "properties": {
+        "name": "杨梅化学成分",
+        "items": [
+          "中性类脂",
+          "糖脂",
+          "磷脂",
+          "棕榈酸",
+          "油酸",
+          "亚油酸"
+        ],
+        "category": [
+          "类脂",
+          "脂肪酸"
+        ],
+        "detail": "杨梅种子含类脂，包括中性类脂、糖脂和磷脂，其中脂肪酸主要为棕榈酸、油酸和亚油酸。"
+      }
+    },
+    {
+      "id": "Compatibility:杨梅相关配伍",
+      "label": "Compatibility",
+      "properties": {
+        "name": "杨梅相关配伍",
+        "items": [
+          {
+            "pair": "食盐、白糖",
+            "effect": "生津止渴，止呕吐，消食",
+            "used_for": "口干口渴、胃气不和、呕吐、饮食不消"
+          },
+          {
+            "pair": "白酒",
+            "effect": "调理肠胃，止呕止泻",
+            "used_for": "肠胃不和、呕吐腹泻、腹痛"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DietTherapy:杨梅药膳食疗",
+      "label": "DietTherapy",
+      "properties": {
+        "name": "杨梅药膳食疗",
+        "items": [
+          {
+            "name": "腌杨梅",
+            "materials": [
+              "杨梅适量",
+              "食盐适量",
+              "白糖适量"
+            ],
+            "effect": "生津止渴，止呕吐，消食",
+            "suitable_for": "口干口渴、胃气不和、呕吐、饮食不消"
+          },
+          {
+            "name": "杨梅酒",
+            "materials": [
+              "鲜杨梅250g",
+              "白酒适量"
+            ],
+            "effect": "调理肠胃，止呕止泻",
+            "suitable_for": "肠胃不和、呕吐腹泻、腹痛"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Population:杨梅适用人群",
+      "label": "Population",
+      "properties": {
+        "name": "杨梅适用人群",
+        "suitable_for": [
+          "烦渴者",
+          "呕吐者",
+          "呃逆者",
+          "胃痛者",
+          "食欲不振者",
+          "食积腹痛者",
+          "饮酒过度者",
+          "腹泻者",
+          "痢疾者",
+          "衄血者",
+          "头痛者",
+          "跌打损伤者",
+          "骨折者",
+          "烫火伤者",
+          "口干口渴者",
+          "肠胃不和者"
+        ]
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "start_id": "Herb:杨梅",
+      "type": "SOURCE_PLANT",
+      "end_id": "Plant:杨梅",
+      "properties": {}
+    },
+    {
+      "start_id": "Plant:杨梅",
+      "type": "BELONGS_TO_FAMILY",
+      "end_id": "PlantFamily:杨梅科",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:杨梅",
+      "type": "HAS_FUNCTION",
+      "end_id": "Function:杨梅功效",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:杨梅",
+      "type": "TREATS",
+      "end_id": "Indication:杨梅主治",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:杨梅",
+      "type": "HAS_USAGE",
+      "end_id": "Usage:杨梅用法用量",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:杨梅",
+      "type": "HAS_PRECAUTION",
+      "end_id": "Precaution:杨梅注意事项",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:杨梅",
+      "type": "USE_WITH_CAUTION_FOR",
+      "end_id": "Population:杨梅慎忌人群",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:杨梅",
+      "type": "CONTAINS_COMPONENT",
+      "end_id": "ChemicalComponent:杨梅化学成分",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:杨梅",
+      "type": "COMPATIBLE_WITH",
+      "end_id": "Compatibility:杨梅相关配伍",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:杨梅",
+      "type": "HAS_DIET_THERAPY",
+      "end_id": "DietTherapy:杨梅药膳食疗",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:杨梅",
+      "type": "SUITABLE_FOR",
+      "end_id": "Population:杨梅适用人群",
+      "properties": {}
+    }
+  ],
+  "text_chunk": {
+    "doc_id": "herb_杨梅",
+    "entity_name": "杨梅",
+    "chunk_type": "summary",
+    "content": "杨梅为杨梅科杨梅 Myrica rubra (Lour.) Siebold et Zucc. 的果实，具有生津解烦、和中消食、解酒、涩肠、止血的功效，主治烦渴、呕吐、呃逆、胃痛、食欲不振、食积腹痛、饮酒过度、腹泻、痢疾、衄血、头痛、跌打损伤、骨折、烫火伤等。杨梅可内服或外用，内服可煎汤，常用量15-30g，或烧灰、盐藏；外用适量，可烧灰涂敷。注意事项包括不可多食，多食可能损齿及筋、令人发热、发疮致痰；血热火旺者不宜多食；并忌生葱。杨梅种子含类脂，包括中性类脂、糖脂和磷脂，其中脂肪酸主要为棕榈酸、油酸和亚油酸。临床应用中，杨梅烧服可用于痢疾，研末搐鼻可用于头痛不止。药膳食疗中，腌杨梅具有生津止渴、止呕吐、消食作用，可用于口干口渴、胃气不和、呕吐或饮食不消；杨梅酒可调理肠胃、止呕止泻，用于肠胃不和、呕吐腹泻或腹痛。杨梅夏季果实成熟时采收，可鲜用或烘干，保存时置于干燥处。"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "nodes": [
+    {
+      "id": "Herb:黄瓜",
+      "label": "Herb",
+      "properties": {
+        "name": "黄瓜",
+        "entity_type": "中药材",
+        "medicinal_part": "果实",
+        "description": "黄瓜为葫芦科香瓜属植物黄瓜 Cucumis sativus L. 的果实。"
+      }
+    },
+    {
+      "id": "Plant:黄瓜",
+      "label": "Plant",
+      "properties": {
+        "name": "黄瓜",
+        "latin_name": "Cucumis sativus L.",
+        "plant_type": "一年生蔓生草本"
+      }
+    },
+    {
+      "id": "PlantFamily:葫芦科",
+      "label": "PlantFamily",
+      "properties": {
+        "name": "葫芦科"
+      }
+    },
+    {
+      "id": "Function:黄瓜功效",
+      "label": "Function",
+      "properties": {
+        "name": "清热，利水，解毒",
+        "items": [
+          "清热",
+          "利水",
+          "解毒"
+        ]
+      }
+    },
+    {
+      "id": "Indication:黄瓜主治",
+      "label": "Indication",
+      "properties": {
+        "name": "热病口渴，小便短赤，水肿尿少，水火烫伤，汗斑，炸疮",
+        "items": [
+          "热病口渴",
+          "小便短赤",
+          "水肿尿少",
+          "水火烫伤",
+          "汗斑",
+          "炸疮"
+        ]
+      }
+    },
+    {
+      "id": "Usage:黄瓜用法用量",
+      "label": "Usage",
+      "properties": {
+        "name": "黄瓜用法用量",
+        "internal_use": "适量，煮熟或生啖；或绞汁服",
+        "external_use": "生擦或捣汁涂"
+      }
+    },
+    {
+      "id": "Precaution:黄瓜注意事项",
+      "label": "Precaution",
+      "properties": {
+        "name": "黄瓜注意事项",
+        "items": [
+          "中寒吐泻者禁服",
+          "病后体弱者禁服"
+        ]
+      }
+    },
+    {
+      "id": "Population:黄瓜慎忌人群",
+      "label": "Population",
+      "properties": {
+        "name": "黄瓜慎忌人群",
+        "not_suitable_for": [
+          "中寒吐泻者",
+          "病后体弱者"
+        ]
+      }
+    },
+    {
+      "id": "ChemicalComponent:黄瓜化学成分",
+      "label": "ChemicalComponent",
+      "properties": {
+        "name": "黄瓜化学成分",
+        "items": [
+          "芸香苷",
+          "异槲皮苷",
+          "精氨酸的葡萄糖苷",
+          "咖啡酸",
+          "绿原酸",
+          "天冬氨酸",
+          "组氨酸",
+          "缬氨酸",
+          "亮氨酸",
+          "维生素B2",
+          "维生素C",
+          "挥发成分",
+          "甾醇成分",
+          "脂肪酸",
+          "葫芦苦素A",
+          "葫芦苦素B",
+          "葫芦苦素C",
+          "葫芦苦素D"
+        ],
+        "detail": "果实含苷类成分、酚酸、氨基酸、维生素B2、维生素C及挥发成分；种子含甾醇成分和脂肪酸；黄瓜头含葫芦苦素A、B、C、D。"
+      }
+    },
+    {
+      "id": "PharmacologicalEffect:黄瓜药理作用",
+      "label": "PharmacologicalEffect",
+      "properties": {
+        "name": "黄瓜药理作用",
+        "items": [
+          "促干扰素生成"
+        ],
+        "detail": "黄瓜水解产物可增加淋巴液中的干扰素，提示黄瓜经初步消化后可能具有诱生干扰素作用。"
+      }
+    },
+    {
+      "id": "Compatibility:黄瓜相关配伍",
+      "label": "Compatibility",
+      "properties": {
+        "name": "黄瓜相关配伍",
+        "items": [
+          {
+            "pair": "黄连",
+            "used_for": "骨蒸劳热、皮肤干燥、心神烦热、口干、小便赤黄",
+            "source": "《圣惠方》"
+          },
+          {
+            "pair": "蜜",
+            "used_for": "小儿热痢",
+            "source": "《海上名方》"
+          },
+          {
+            "pair": "醋",
+            "used_for": "水病肚胀至四肢肿",
+            "source": "《千金方》"
+          },
+          {
+            "pair": "硼砂",
+            "used_for": "汗斑",
+            "source": "《王氏医存》"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DietTherapy:黄瓜药膳食疗",
+      "label": "DietTherapy",
+      "properties": {
+        "name": "黄瓜药膳食疗",
+        "items": [
+          {
+            "name": "大蒜拌黄瓜",
+            "materials": [
+              "大蒜20g",
+              "黄瓜200g",
+              "盐3g",
+              "葱10g",
+              "醋10g",
+              "白糖3g",
+              "芝麻油5ml"
+            ],
+            "effect": "清热，解毒，利尿降压",
+            "suitable_for": "高血压患者"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Population:黄瓜适用人群",
+      "label": "Population",
+      "properties": {
+        "name": "黄瓜适用人群",
+        "suitable_for": [
+          "热病口渴者",
+          "小便短赤者",
+          "水肿尿少者",
+          "水火烫伤者",
+          "汗斑者",
+          "炸疮者",
+          "高血压患者"
+        ]
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "start_id": "Herb:黄瓜",
+      "type": "SOURCE_PLANT",
+      "end_id": "Plant:黄瓜",
+      "properties": {}
+    },
+    {
+      "start_id": "Plant:黄瓜",
+      "type": "BELONGS_TO_FAMILY",
+      "end_id": "PlantFamily:葫芦科",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:黄瓜",
+      "type": "HAS_FUNCTION",
+      "end_id": "Function:黄瓜功效",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:黄瓜",
+      "type": "TREATS",
+      "end_id": "Indication:黄瓜主治",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:黄瓜",
+      "type": "HAS_USAGE",
+      "end_id": "Usage:黄瓜用法用量",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:黄瓜",
+      "type": "HAS_PRECAUTION",
+      "end_id": "Precaution:黄瓜注意事项",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:黄瓜",
+      "type": "NOT_SUITABLE_FOR",
+      "end_id": "Population:黄瓜慎忌人群",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:黄瓜",
+      "type": "CONTAINS_COMPONENT",
+      "end_id": "ChemicalComponent:黄瓜化学成分",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:黄瓜",
+      "type": "HAS_PHARMACOLOGICAL_EFFECT",
+      "end_id": "PharmacologicalEffect:黄瓜药理作用",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:黄瓜",
+      "type": "COMPATIBLE_WITH",
+      "end_id": "Compatibility:黄瓜相关配伍",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:黄瓜",
+      "type": "HAS_DIET_THERAPY",
+      "end_id": "DietTherapy:黄瓜药膳食疗",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:黄瓜",
+      "type": "SUITABLE_FOR",
+      "end_id": "Population:黄瓜适用人群",
+      "properties": {}
+    }
+  ],
+  "text_chunk": {
+    "doc_id": "herb_黄瓜",
+    "entity_name": "黄瓜",
+    "chunk_type": "summary",
+    "content": "黄瓜为葫芦科香瓜属植物黄瓜 Cucumis sativus L. 的果实，具有清热、利水、解毒的功效，主治热病口渴、小便短赤、水肿尿少、水火烫伤、汗斑、炸疮。黄瓜可内服或外用，内服适量，可煮熟或生食，也可绞汁服；外用可生擦或捣汁涂。注意事项为中寒吐泻及病后体弱者禁服。黄瓜果实含芸香苷、异槲皮苷、精氨酸的葡萄糖苷、咖啡酸、绿原酸、天冬氨酸、组氨酸、缬氨酸、亮氨酸、维生素B2、维生素C及挥发成分，种子含甾醇成分和脂肪酸，黄瓜头含葫芦苦素A、B、C、D。药理作用方面，黄瓜水解产物可能具有促干扰素生成作用。临床配伍中，黄瓜可配黄连用于骨蒸劳热、皮肤干燥、心神烦热、口干、小便赤黄；配蜜用于小儿热痢；配醋用于水病肚胀至四肢肿；配硼砂用于汗斑。药膳食疗中，大蒜拌黄瓜具有清热、解毒、利尿降压的作用，可作为高血压患者的常食菜肴。"
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "nodes": [
+    {
+      "id": "Herb:炒白术",
+      "label": "Herb",
+      "properties": {
+        "name": "炒白术",
+        "entity_type": "中药材",
+        "medicinal_part": "干燥根茎",
+        "processing_type": "炮制加工品",
+        "processed_from": "白术",
+        "description": "炒白术是中药材白术的炮制加工品，为菊科植物白术 Atractylodes macrocephala Koidz. 的干燥根茎，经过净选、切制、加辅料炒制而成。"
+      }
+    },
+    {
+      "id": "Plant:白术",
+      "label": "Plant",
+      "properties": {
+        "name": "白术",
+        "latin_name": "Atractylodes macrocephala Koidz.",
+        "plant_type": "多年生草本"
+      }
+    },
+    {
+      "id": "PlantFamily:菊科",
+      "label": "PlantFamily",
+      "properties": {
+        "name": "菊科"
+      }
+    },
+    {
+      "id": "Function:炒白术功效",
+      "label": "Function",
+      "properties": {
+        "name": "健脾消食和胃，补脾止泻",
+        "items": [
+          "健脾消食和胃",
+          "补脾止泻"
+        ],
+        "detail": "麸炒白术主要具有健脾消食和胃的功效；土炒白术主要具有补脾止泻的功效。"
+      }
+    },
+    {
+      "id": "Indication:炒白术主治",
+      "label": "Indication",
+      "properties": {
+        "name": "脾胃不和，运化失常，食少胀满，倦怠乏力，脾虚食少，泄泻便溏",
+        "items": [
+          "脾胃不和",
+          "运化失常",
+          "食少胀满",
+          "倦怠乏力",
+          "脾虚食少",
+          "泄泻便溏"
+        ],
+        "detail": "麸炒白术常用于治疗脾胃不和、运化失常所致的食少胀满、倦怠乏力等；土炒白术常用于治疗脾虚食少、泄泻便溏等。"
+      }
+    },
+    {
+      "id": "Usage:炒白术用法用量",
+      "label": "Usage",
+      "properties": {
+        "name": "炒白术用法用量",
+        "internal_use": "煎服，6-12g；或熬膏；或入丸、散",
+        "instruction": "常规煎煮，宜饭前服。"
+      }
+    },
+    {
+      "id": "Precaution:炒白术注意事项",
+      "label": "Precaution",
+      "properties": {
+        "name": "炒白术注意事项",
+        "items": [
+          "阴虚内热者慎用",
+          "津液亏耗燥渴者慎用",
+          "低血糖患者不宜单味药大量长期服用",
+          "妊娠胎动不安属热证者不宜单味药大量服用",
+          "不宜与链霉素、新霉素、磺胺类、灰黄霉素等抗菌药物合用",
+          "不宜与降血糖药合用",
+          "不宜与汞剂、碘剂、砷剂合用",
+          "不宜与抗组胺药、利尿药等合用",
+          "用药期间宜清淡、易消化饮食",
+          "忌生冷、油腻食物",
+          "不宜同食桃、李、雀肉、芫荽、蒜和青鱼"
+        ],
+        "adverse_reactions": [
+          "过敏反应",
+          "消化道不良反应",
+          "神经系统不良反应"
+        ]
+      }
+    },
+    {
+      "id": "Population:炒白术慎忌人群",
+      "label": "Population",
+      "properties": {
+        "name": "炒白术慎忌人群",
+        "not_suitable_for": [
+          "低血糖患者",
+          "妊娠胎动不安属热证者"
+        ],
+        "use_with_caution_for": [
+          "阴虚内热者",
+          "津液亏耗燥渴者",
+          "需同时使用抗菌药物者",
+          "需同时使用降血糖药者",
+          "需同时使用抗组胺药者",
+          "需同时使用利尿药者"
+        ]
+      }
+    },
+    {
+      "id": "ChemicalComponent:炒白术化学成分",
+      "label": "ChemicalComponent",
+      "properties": {
+        "name": "炒白术化学成分",
+        "items": [
+          "白术内酯Ⅱ",
+          "白术内酯Ⅲ",
+          "苍术酮",
+          "双白术内酯"
+        ]
+      }
+    },
+    {
+      "id": "PharmacologicalEffect:炒白术药理作用",
+      "label": "PharmacologicalEffect",
+      "properties": {
+        "name": "炒白术药理作用",
+        "items": [
+          "促进胃肠运动",
+          "增强免疫功能",
+          "抗菌",
+          "降血糖",
+          "抗氧化"
+        ]
+      }
+    },
+    {
+      "id": "Meridian:炒白术归经",
+      "label": "Meridian",
+      "properties": {
+        "name": "脾、胃经",
+        "items": [
+          "脾经",
+          "胃经"
+        ]
+      }
+    },
+    {
+      "id": "Taste:苦甘",
+      "label": "Taste",
+      "properties": {
+        "name": "苦、甘",
+        "items": [
+          "苦",
+          "甘"
+        ]
+      }
+    },
+    {
+      "id": "Nature:温",
+      "label": "Nature",
+      "properties": {
+        "name": "温"
+      }
+    },
+    {
+      "id": "Compatibility:炒白术常用配伍",
+      "label": "Compatibility",
+      "properties": {
+        "name": "炒白术常用配伍",
+        "items": [
+          {
+            "pair": "枳实",
+            "herb_type": "麸炒白术",
+            "effect": "补脾气，消痞满",
+            "used_for": "脾虚气滞、饮食停积所致的脘腹痞满"
+          },
+          {
+            "pair": "白芍、防风、陈皮",
+            "herb_type": "土炒白术",
+            "effect": "泻肝补脾",
+            "used_for": "肝旺脾虚所致的肠鸣腹痛、大便泄泻"
+          },
+          {
+            "pair": "干姜、人参、炙甘草",
+            "herb_type": "土炒白术",
+            "effect": "补气健脾，温中散寒",
+            "used_for": "脾阳不足、中焦虚寒所致的大便泄泻"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DietTherapy:炒白术药膳食疗",
+      "label": "DietTherapy",
+      "properties": {
+        "name": "炒白术药膳食疗",
+        "items": [
+          {
+            "name": "十全大补汤",
+            "materials": [
+              "龟1只",
+              "党参10g",
+              "炙黄芪10g",
+              "炒白术10g",
+              "酒白芍10g",
+              "茯苓10g",
+              "肉桂3g",
+              "生地黄15g",
+              "当归15g",
+              "川芎6g",
+              "炙甘草6g",
+              "大枣5枚",
+              "生姜适量"
+            ],
+            "effect": "补气养血"
+          },
+          {
+            "name": "八宝鸡汤",
+            "materials": [
+              "党参10g",
+              "茯苓10g",
+              "炒白术10g",
+              "白芍10g",
+              "炙甘草6g",
+              "熟地15g",
+              "当归15g",
+              "川芎7g",
+              "白条肥母鸡1只",
+              "猪肉500g",
+              "猪骨500g",
+              "葱段适量",
+              "姜片适量"
+            ],
+            "effect": "调补气血"
+          }
+        ]
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "start_id": "Herb:炒白术",
+      "type": "SOURCE_PLANT",
+      "end_id": "Plant:白术",
+      "properties": {}
+    },
+    {
+      "start_id": "Plant:白术",
+      "type": "BELONGS_TO_FAMILY",
+      "end_id": "PlantFamily:菊科",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:炒白术",
+      "type": "HAS_FUNCTION",
+      "end_id": "Function:炒白术功效",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:炒白术",
+      "type": "TREATS",
+      "end_id": "Indication:炒白术主治",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:炒白术",
+      "type": "HAS_USAGE",
+      "end_id": "Usage:炒白术用法用量",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:炒白术",
+      "type": "HAS_PRECAUTION",
+      "end_id": "Precaution:炒白术注意事项",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:炒白术",
+      "type": "NOT_SUITABLE_FOR",
+      "end_id": "Population:炒白术慎忌人群",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:炒白术",
+      "type": "CONTAINS_COMPONENT",
+      "end_id": "ChemicalComponent:炒白术化学成分",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:炒白术",
+      "type": "HAS_PHARMACOLOGICAL_EFFECT",
+      "end_id": "PharmacologicalEffect:炒白术药理作用",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:炒白术",
+      "type": "ENTERS_MERIDIAN",
+      "end_id": "Meridian:炒白术归经",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:炒白术",
+      "type": "HAS_TASTE",
+      "end_id": "Taste:苦甘",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:炒白术",
+      "type": "HAS_NATURE",
+      "end_id": "Nature:温",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:炒白术",
+      "type": "COMPATIBLE_WITH",
+      "end_id": "Compatibility:炒白术常用配伍",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:炒白术",
+      "type": "HAS_DIET_THERAPY",
+      "end_id": "DietTherapy:炒白术药膳食疗",
+      "properties": {}
+    }
+  ],
+  "text_chunk": {
+    "doc_id": "herb_炒白术",
+    "entity_name": "炒白术",
+    "chunk_type": "summary",
+    "content": "炒白术是中药材白术的炮制加工品，为菊科植物白术 Atractylodes macrocephala Koidz. 的干燥根茎，经过净选、切制、加辅料炒制而成，产于浙江、安徽等地。炒白术味苦、甘，性温，归脾、胃经，根据辅料不同可分为麸炒白术和土炒白术。麸炒白术主要具有健脾消食和胃的功效，常用于脾胃不和、运化失常所致的食少胀满、倦怠乏力等；土炒白术主要具有补脾止泻的功效，常用于脾虚食少、泄泻便溏等。炒白术可煎服，常用量6-12g，或熬膏，或入丸、散，常规煎煮，宜饭前服。使用时需注意，阴虚内热或津液亏耗燥渴者慎用，低血糖患者不宜单味药大量长期服用，妊娠胎动不安属热证者不宜单味药大量服用。本品不宜与链霉素、新霉素、磺胺类、灰黄霉素等抗菌药物，以及降血糖药、汞剂、碘剂、砷剂、抗组胺药、利尿药等合用。炒白术含有白术内酯Ⅱ、白术内酯Ⅲ、苍术酮、双白术内酯等成分，现代药理研究发现其具有促进胃肠运动、增强免疫功能、抗菌、降血糖、抗氧化等作用。临床配伍中，麸炒白术可与枳实同用，用于脾虚气滞、饮食停积所致的脘腹痞满；土炒白术可与白芍、防风、陈皮同用，用于肝旺脾虚所致的肠鸣腹痛、大便泄泻；土炒白术也可与干姜、人参、炙甘草同用，用于脾阳不足、中焦虚寒所致的大便泄泻。"
+  }
+}

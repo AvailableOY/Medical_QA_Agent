@@ -1,0 +1,271 @@
+{
+  "nodes": [
+    {
+      "id": "Herb:车前草",
+      "label": "Herb",
+      "properties": {
+        "name": "车前草",
+        "entity_type": "中药材",
+        "medicinal_part": "干燥全草",
+        "description": "车前草为车前科植物车前 Plantago asiatica L. 或平车前 Plantago depressa Willd. 的干燥全草。"
+      }
+    },
+    {
+      "id": "Plant:车前",
+      "label": "Plant",
+      "properties": {
+        "name": "车前",
+        "latin_name": "Plantago asiatica L.",
+        "plant_type": "多年生草本"
+      }
+    },
+    {
+      "id": "Plant:平车前",
+      "label": "Plant",
+      "properties": {
+        "name": "平车前",
+        "latin_name": "Plantago depressa Willd."
+      }
+    },
+    {
+      "id": "PlantFamily:车前科",
+      "label": "PlantFamily",
+      "properties": {
+        "name": "车前科"
+      }
+    },
+    {
+      "id": "Function:车前草功效",
+      "label": "Function",
+      "properties": {
+        "name": "清热利尿通淋，祛痰，凉血，解毒",
+        "items": [
+          "清热利尿通淋",
+          "祛痰",
+          "凉血",
+          "解毒"
+        ]
+      }
+    },
+    {
+      "id": "Indication:车前草主治",
+      "label": "Indication",
+      "properties": {
+        "name": "热淋涩痛，水肿尿少，暑湿泄泻，痰热咳嗽，吐血衄血，痈肿疮毒",
+        "items": [
+          "热淋涩痛",
+          "水肿尿少",
+          "暑湿泄泻",
+          "痰热咳嗽",
+          "吐血衄血",
+          "痈肿疮毒"
+        ]
+      }
+    },
+    {
+      "id": "Usage:车前草用法用量",
+      "label": "Usage",
+      "properties": {
+        "name": "车前草用法用量",
+        "internal_use": "煎汤，15-30g，鲜品30-60g；或捣汁服",
+        "external_use": "适量，煎水洗、捣烂敷或绞汁涂"
+      }
+    },
+    {
+      "id": "Precaution:车前草注意事项",
+      "label": "Precaution",
+      "properties": {
+        "name": "车前草注意事项",
+        "items": [
+          "内伤劳倦者慎服",
+          "阳气下陷者慎服",
+          "肾虚精滑者慎服",
+          "内无湿热者慎服"
+        ]
+      }
+    },
+    {
+      "id": "Population:车前草慎忌人群",
+      "label": "Population",
+      "properties": {
+        "name": "车前草慎忌人群",
+        "use_with_caution_for": [
+          "内伤劳倦者",
+          "阳气下陷者",
+          "肾虚精滑者",
+          "内无湿热者"
+        ]
+      }
+    },
+    {
+      "id": "ChemicalComponent:车前草化学成分",
+      "label": "ChemicalComponent",
+      "properties": {
+        "name": "车前草化学成分",
+        "items": [
+          "熊果酸",
+          "正三十一烷",
+          "谷甾醇",
+          "豆甾醇",
+          "车前苷"
+        ],
+        "detail": "车前草含熊果酸、正三十一烷、谷甾醇、豆甾醇等；地上部分含车前苷。"
+      }
+    },
+    {
+      "id": "PharmacologicalEffect:车前草药理作用",
+      "label": "PharmacologicalEffect",
+      "properties": {
+        "name": "车前草药理作用",
+        "items": [
+          "利尿",
+          "降尿酸",
+          "止咳祛痰",
+          "抗抑郁",
+          "抗氧化",
+          "保肝"
+        ]
+      }
+    },
+    {
+      "id": "Compatibility:车前草常用配伍",
+      "label": "Compatibility",
+      "properties": {
+        "name": "车前草常用配伍",
+        "items": [
+          {
+            "pair": "旱莲草",
+            "effect": "滋阴清热，利尿通淋，凉血止血",
+            "used_for": "阴虚血热之尿血、血淋"
+          },
+          {
+            "pair": "车前子",
+            "effect": "清热利湿，利尿通淋",
+            "used_for": "湿热蕴结膀胱之小便短少、赤涩热痛、癃闭、尿血、水肿、暑热泻痢、石淋"
+          },
+          {
+            "pair": "大蓟",
+            "effect": "清热利湿，凉血止血",
+            "used_for": "湿热所致之血尿"
+          },
+          {
+            "pair": "通草、葵根、芒硝",
+            "used_for": "热淋小便涩痛"
+          },
+          {
+            "pair": "石韦、当归、白芍、蒲黄",
+            "used_for": "虚劳内伤、下焦客热、小便出血"
+          },
+          {
+            "pair": "小麦",
+            "used_for": "小儿小便不通"
+          },
+          {
+            "pair": "铁马鞭",
+            "used_for": "泄泻"
+          },
+          {
+            "pair": "干蓝、淡竹叶",
+            "used_for": "眼热眦赤、生赤脉息肉"
+          },
+          {
+            "pair": "益母草、地胆草",
+            "used_for": "丹毒、身体赤肿疼痛"
+          },
+          {
+            "pair": "凤尾草",
+            "used_for": "乳蛾喉痹"
+          },
+          {
+            "pair": "枸杞根",
+            "used_for": "瘰疬"
+          },
+          {
+            "pair": "葱白、枣",
+            "used_for": "湿气腰痛"
+          }
+        ]
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "start_id": "Herb:车前草",
+      "type": "SOURCE_PLANT",
+      "end_id": "Plant:车前",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:车前草",
+      "type": "SOURCE_PLANT",
+      "end_id": "Plant:平车前",
+      "properties": {}
+    },
+    {
+      "start_id": "Plant:车前",
+      "type": "BELONGS_TO_FAMILY",
+      "end_id": "PlantFamily:车前科",
+      "properties": {}
+    },
+    {
+      "start_id": "Plant:平车前",
+      "type": "BELONGS_TO_FAMILY",
+      "end_id": "PlantFamily:车前科",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:车前草",
+      "type": "HAS_FUNCTION",
+      "end_id": "Function:车前草功效",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:车前草",
+      "type": "TREATS",
+      "end_id": "Indication:车前草主治",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:车前草",
+      "type": "HAS_USAGE",
+      "end_id": "Usage:车前草用法用量",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:车前草",
+      "type": "HAS_PRECAUTION",
+      "end_id": "Precaution:车前草注意事项",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:车前草",
+      "type": "USE_WITH_CAUTION_FOR",
+      "end_id": "Population:车前草慎忌人群",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:车前草",
+      "type": "CONTAINS_COMPONENT",
+      "end_id": "ChemicalComponent:车前草化学成分",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:车前草",
+      "type": "HAS_PHARMACOLOGICAL_EFFECT",
+      "end_id": "PharmacologicalEffect:车前草药理作用",
+      "properties": {}
+    },
+    {
+      "start_id": "Herb:车前草",
+      "type": "COMPATIBLE_WITH",
+      "end_id": "Compatibility:车前草常用配伍",
+      "properties": {}
+    }
+  ],
+  "text_chunk": {
+    "doc_id": "herb_车前草",
+    "entity_name": "车前草",
+    "chunk_type": "summary",
+    "content": "车前草为车前科植物车前 Plantago asiatica L. 或平车前 Plantago depressa Willd. 的干燥全草，具有清热利尿通淋、祛痰、凉血、解毒的功效，主治热淋涩痛、水肿尿少、暑湿泄泻、痰热咳嗽、吐血衄血、痈肿疮毒。车前草可内服或外用，内服煎汤15-30g，鲜品30-60g，或捣汁服；外用适量，可煎水洗、捣烂敷或绞汁涂。注意事项包括内伤劳倦、阳气下陷、肾虚精滑及内无湿热者慎服。车前草含熊果酸、正三十一烷、谷甾醇、豆甾醇、车前苷等成分，现代药理研究显示其具有利尿和降尿酸、止咳祛痰、抗抑郁、抗氧化、保肝等作用。临床配伍中，车前草可配旱莲草用于阴虚血热之尿血、血淋；配车前子用于湿热蕴结膀胱之小便短少、赤涩热痛、癃闭、尿血、水肿、暑热泻痢、石淋；配大蓟用于湿热所致之血尿。车前草夏季采挖，除去泥沙，晒干，炮制时除去杂质，抢水洗净，稍润，切段，干燥。"
+  }
+}
