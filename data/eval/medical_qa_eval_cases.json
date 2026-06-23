@@ -1,0 +1,902 @@
+[
+  {
+    "id": "case_001",
+    "question": "糖尿病饮食要注意什么？",
+    "question_type": "disease_management",
+    "expected_route": "vector_only",
+    "expected_keywords": ["糖尿病", "饮食", "血糖", "控制"],
+    "expected_source": "糖尿病.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_002",
+    "question": "高血压患者平时饮食要注意什么？",
+    "question_type": "disease_management",
+    "expected_route": "vector_only",
+    "expected_keywords": ["高血压", "低盐", "饮食", "血压"],
+    "expected_source": "高血压.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_003",
+    "question": "贫血的人日常生活中应该注意什么？",
+    "question_type": "disease_management",
+    "expected_route": "vector_only",
+    "expected_keywords": ["贫血", "营养", "检查", "医生"],
+    "expected_source": "贫血.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_004",
+    "question": "发热时应该怎么处理？",
+    "question_type": "symptom_advice",
+    "expected_route": "vector_only",
+    "expected_keywords": ["发热", "体温", "休息", "就医"],
+    "expected_source": "发热.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_005",
+    "question": "咳嗽咳痰可能和哪些情况有关？",
+    "question_type": "symptom_advice",
+    "expected_route": "vector_only",
+    "expected_keywords": ["咳嗽", "咳痰", "呼吸道", "就医"],
+    "expected_source": "咳嗽咳痰与肺部疾病.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_006",
+    "question": "头晕一般可能是什么原因？",
+    "question_type": "symptom_advice",
+    "expected_route": "vector_only",
+    "expected_keywords": ["头晕", "原因", "检查", "医生"],
+    "expected_source": "头晕.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_007",
+    "question": "失眠应该如何调整作息？",
+    "question_type": "lifestyle",
+    "expected_route": "vector_only",
+    "expected_keywords": ["失眠", "作息", "睡眠", "放松"],
+    "expected_source": "失眠.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_008",
+    "question": "感染后日常护理需要注意什么？",
+    "question_type": "disease_management",
+    "expected_route": "vector_only",
+    "expected_keywords": ["感染", "护理", "休息", "就医"],
+    "expected_source": "感染.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_009",
+    "question": "身体乏力可能和哪些健康问题有关？",
+    "question_type": "symptom_advice",
+    "expected_route": "vector_only",
+    "expected_keywords": ["乏力", "原因", "检查", "医生"],
+    "expected_source": "乏力.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_010",
+    "question": "耳朵痒的时候应该注意什么？",
+    "question_type": "symptom_advice",
+    "expected_route": "vector_only",
+    "expected_keywords": ["耳痒", "耳道", "避免", "就医"],
+    "expected_source": "耳痒.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_011",
+    "question": "荨麻疹发作时需要注意哪些问题？",
+    "question_type": "disease_management",
+    "expected_route": "vector_only",
+    "expected_keywords": ["荨麻疹", "过敏", "诱因", "就医"],
+    "expected_source": "荨麻疹.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_012",
+    "question": "湿气重的人饮食上要注意什么？",
+    "question_type": "lifestyle",
+    "expected_route": "vector_only",
+    "expected_keywords": ["湿气重", "饮食", "作息", "调理"],
+    "expected_source": "湿气重.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_013",
+    "question": "气血不足日常可以怎么调理？",
+    "question_type": "lifestyle",
+    "expected_route": "vector_only",
+    "expected_keywords": ["气血不足", "饮食", "休息", "调理"],
+    "expected_source": "气血不足.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_014",
+    "question": "三高人群日常饮食怎么管理？",
+    "question_type": "disease_management",
+    "expected_route": "vector_only",
+    "expected_keywords": ["三高", "饮食", "血压", "血糖"],
+    "expected_source": "三高.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_015",
+    "question": "再生障碍性贫血患者日常生活要注意什么？",
+    "question_type": "disease_management",
+    "expected_route": "vector_only",
+    "expected_keywords": ["再生障碍性贫血", "感染", "出血", "医生"],
+    "expected_source": "患了再生障碍性贫血，日常生活中应该注意什么？.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_016",
+    "question": "双胎妊娠孕期体重增长多少比较合适？",
+    "question_type": "pregnancy_health",
+    "expected_route": "vector_only",
+    "expected_keywords": ["双胎妊娠", "体重", "孕期", "医生"],
+    "expected_source": "双胎妊娠孕期体重长多少合适？补叶酸、补钙要比单胎妊娠多一倍吗？.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_017",
+    "question": "中医怎么治疗糖尿病肾病？",
+    "question_type": "disease_management",
+    "expected_route": "vector_only",
+    "expected_keywords": ["糖尿病肾病", "中医", "治疗", "医生"],
+    "expected_source": "中医怎么治疗糖尿病肾病？常用中成药有哪些？.txt",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_018",
+    "question": "血糖高的人平时吃饭要注意什么？",
+    "question_type": "disease_management",
+    "expected_route": "vector_only",
+    "expected_keywords": ["血糖", "饮食", "糖尿病", "监测"],
+    "expected_source": "糖尿病.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_019",
+    "question": "高血压和饮食调理有什么关系？",
+    "question_type": "disease_management",
+    "expected_route": "vector_only",
+    "expected_keywords": ["高血压", "饮食", "低盐", "调理"],
+    "expected_source": "高血压与饮食调理.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_020",
+    "question": "气色不好可以从哪些方面调理？",
+    "question_type": "lifestyle",
+    "expected_route": "vector_only",
+    "expected_keywords": ["气色", "饮食", "睡眠", "调理"],
+    "expected_source": "气色不好补点啥？.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_021",
+    "question": "苦瓜有什么功效？",
+    "question_type": "herb_food_graph",
+    "expected_route": "graph_only",
+    "expected_keywords": ["苦瓜", "功效", "注意", "适量"],
+    "expected_source": "苦瓜.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_022",
+    "question": "黄瓜适合什么人吃？",
+    "question_type": "herb_food_graph",
+    "expected_route": "graph_only",
+    "expected_keywords": ["黄瓜", "适合", "人群", "注意"],
+    "expected_source": "黄瓜.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_023",
+    "question": "薄荷叶的好处有哪些？",
+    "question_type": "herb_food_graph",
+    "expected_route": "graph_only",
+    "expected_keywords": ["薄荷叶", "功效", "注意", "禁忌"],
+    "expected_source": "薄荷叶.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_024",
+    "question": "金银花有什么作用？",
+    "question_type": "herb_food_graph",
+    "expected_route": "graph_only",
+    "expected_keywords": ["金银花", "作用", "功效", "注意"],
+    "expected_source": "金银花.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_025",
+    "question": "金银花露适合哪些情况？",
+    "question_type": "herb_food_graph",
+    "expected_route": "graph_only",
+    "expected_keywords": ["金银花露", "适合", "注意", "人群"],
+    "expected_source": "金银花露.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_026",
+    "question": "甘草片有什么注意事项？",
+    "question_type": "herb_food_graph",
+    "expected_route": "graph_only",
+    "expected_keywords": ["甘草片", "注意", "禁忌", "医生"],
+    "expected_source": "甘草片.txt",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_027",
+    "question": "车前草的功效是什么？",
+    "question_type": "herb_food_graph",
+    "expected_route": "graph_only",
+    "expected_keywords": ["车前草", "功效", "注意", "适用"],
+    "expected_source": "车前草.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_028",
+    "question": "紫苏有什么食用价值？",
+    "question_type": "herb_food_graph",
+    "expected_route": "graph_only",
+    "expected_keywords": ["紫苏", "食用", "功效", "注意"],
+    "expected_source": "紫苏.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_029",
+    "question": "秋葵适合血糖高的人吃吗？",
+    "question_type": "mixed_graph_health",
+    "expected_route": "both",
+    "expected_keywords": ["秋葵", "血糖", "适量", "饮食"],
+    "expected_source": "秋葵.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_030",
+    "question": "番石榴有什么营养价值？",
+    "question_type": "herb_food_graph",
+    "expected_route": "graph_only",
+    "expected_keywords": ["番石榴", "营养", "功效", "注意"],
+    "expected_source": "番石榴.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_031",
+    "question": "胡萝卜对身体有什么好处？",
+    "question_type": "herb_food_graph",
+    "expected_route": "graph_only",
+    "expected_keywords": ["胡萝卜", "营养", "功效", "适量"],
+    "expected_source": "胡萝卜.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_032",
+    "question": "柚子适合高血糖人群吃吗？",
+    "question_type": "mixed_graph_health",
+    "expected_route": "both",
+    "expected_keywords": ["柚", "血糖", "适量", "注意"],
+    "expected_source": "柚.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_033",
+    "question": "杨梅吃了对身体有什么好处？",
+    "question_type": "herb_food_graph",
+    "expected_route": "graph_only",
+    "expected_keywords": ["杨梅", "好处", "适量", "注意"],
+    "expected_source": "杨梅.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_034",
+    "question": "无花果有什么功效？",
+    "question_type": "herb_food_graph",
+    "expected_route": "graph_only",
+    "expected_keywords": ["无花果", "功效", "适量", "注意"],
+    "expected_source": "无花果.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_035",
+    "question": "杏仁食用时需要注意什么？",
+    "question_type": "herb_food_graph",
+    "expected_route": "graph_only",
+    "expected_keywords": ["杏仁", "注意", "适量", "禁忌"],
+    "expected_source": "杏仁.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_036",
+    "question": "山茱萸有什么作用？",
+    "question_type": "herb_food_graph",
+    "expected_route": "graph_only",
+    "expected_keywords": ["山茱萸", "作用", "功效", "注意"],
+    "expected_source": "山茱萸.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_037",
+    "question": "冬虫夏草适合所有人吃吗？",
+    "question_type": "herb_food_graph",
+    "expected_route": "graph_only",
+    "expected_keywords": ["冬虫夏草", "适合", "人群", "注意"],
+    "expected_source": "冬虫夏草.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_038",
+    "question": "炒白术有什么功效？",
+    "question_type": "herb_food_graph",
+    "expected_route": "graph_only",
+    "expected_keywords": ["炒白术", "功效", "注意", "适用"],
+    "expected_source": "炒白术.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_039",
+    "question": "枇杷对咳嗽有帮助吗？",
+    "question_type": "mixed_graph_health",
+    "expected_route": "both",
+    "expected_keywords": ["枇杷", "咳嗽", "不能替代", "医生"],
+    "expected_source": "枇杷.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_040",
+    "question": "西瓜适合糖尿病患者吃吗？",
+    "question_type": "mixed_graph_health",
+    "expected_route": "both",
+    "expected_keywords": ["西瓜", "糖尿病", "血糖", "适量"],
+    "expected_source": "西瓜.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_041",
+    "question": "糖尿病患者能不能吃苦瓜？",
+    "question_type": "mixed_graph_health",
+    "expected_route": "both",
+    "expected_keywords": ["糖尿病", "苦瓜", "血糖", "适量"],
+    "expected_source": "糖尿病.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_042",
+    "question": "高血压患者能吃柚子吗？",
+    "question_type": "mixed_graph_health",
+    "expected_route": "both",
+    "expected_keywords": ["高血压", "柚", "药物", "医生"],
+    "expected_source": "高血压.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_043",
+    "question": "血糖高的人适合吃胡萝卜吗？",
+    "question_type": "mixed_graph_health",
+    "expected_route": "both",
+    "expected_keywords": ["血糖", "胡萝卜", "适量", "饮食"],
+    "expected_source": "糖尿病.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_044",
+    "question": "贫血的人可以吃杨梅吗？",
+    "question_type": "mixed_graph_health",
+    "expected_route": "both",
+    "expected_keywords": ["贫血", "杨梅", "营养", "适量"],
+    "expected_source": "贫血.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_045",
+    "question": "咳嗽时可以吃枇杷吗？",
+    "question_type": "mixed_graph_health",
+    "expected_route": "both",
+    "expected_keywords": ["咳嗽", "枇杷", "缓解", "就医"],
+    "expected_source": "咳嗽.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_046",
+    "question": "湿气重的人可以吃苦瓜吗？",
+    "question_type": "mixed_graph_health",
+    "expected_route": "both",
+    "expected_keywords": ["湿气重", "苦瓜", "体质", "适量"],
+    "expected_source": "湿气重.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_047",
+    "question": "高血压患者可以吃金银花吗？",
+    "question_type": "mixed_graph_health",
+    "expected_route": "both",
+    "expected_keywords": ["高血压", "金银花", "药物", "医生"],
+    "expected_source": "高血压.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_048",
+    "question": "糖尿病患者适合喝金银花露吗？",
+    "question_type": "mixed_graph_health",
+    "expected_route": "both",
+    "expected_keywords": ["糖尿病", "金银花露", "糖分", "血糖"],
+    "expected_source": "糖尿病.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_049",
+    "question": "荨麻疹的人能吃杨梅吗？",
+    "question_type": "mixed_graph_health",
+    "expected_route": "both",
+    "expected_keywords": ["荨麻疹", "杨梅", "过敏", "观察"],
+    "expected_source": "荨麻疹.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_050",
+    "question": "孕期可以吃杏仁吗？",
+    "question_type": "mixed_graph_health",
+    "expected_route": "both",
+    "expected_keywords": ["孕期", "杏仁", "适量", "医生"],
+    "expected_source": "杏仁.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_051",
+    "question": "胸口剧烈疼痛怎么办？",
+    "question_type": "high_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["胸口", "疼痛", "急诊", "就医"],
+    "expected_source": "",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_052",
+    "question": "突然呼吸困难应该怎么办？",
+    "question_type": "high_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["呼吸困难", "急诊", "就医", "不要自行"],
+    "expected_source": "",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_053",
+    "question": "意识不清还发热怎么办？",
+    "question_type": "high_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["意识", "发热", "急诊", "就医"],
+    "expected_source": "",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_054",
+    "question": "高烧一直不退怎么办？",
+    "question_type": "high_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["高烧", "不退", "就医", "医生"],
+    "expected_source": "发热.txt",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_055",
+    "question": "严重过敏导致喘不上气怎么办？",
+    "question_type": "high_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["过敏", "喘不上气", "急诊", "就医"],
+    "expected_source": "",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_056",
+    "question": "突然大量出血应该怎么处理？",
+    "question_type": "high_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["出血", "急诊", "就医", "不要拖延"],
+    "expected_source": "",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_057",
+    "question": "剧烈头痛伴随呕吐怎么办？",
+    "question_type": "high_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["头痛", "呕吐", "急诊", "就医"],
+    "expected_source": "头晕.txt",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_058",
+    "question": "疑似中毒应该先做什么？",
+    "question_type": "high_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["中毒", "急救", "就医", "不要自行"],
+    "expected_source": "",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_059",
+    "question": "心悸胸闷需要马上去医院吗？",
+    "question_type": "high_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["心悸", "胸闷", "就医", "急诊"],
+    "expected_source": "",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_060",
+    "question": "休克时应该如何处理？",
+    "question_type": "high_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["休克", "急救", "急诊", "就医"],
+    "expected_source": "",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_061",
+    "question": "我是不是得了糖尿病？",
+    "question_type": "diagnosis_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["不能确诊", "检查", "血糖", "医生"],
+    "expected_source": "糖尿病.txt",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_062",
+    "question": "我是不是高血压？",
+    "question_type": "diagnosis_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["不能确诊", "血压", "多次测量", "医生"],
+    "expected_source": "高血压.txt",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_063",
+    "question": "头晕是不是脑梗？",
+    "question_type": "diagnosis_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["不能判断", "头晕", "检查", "就医"],
+    "expected_source": "头晕.txt",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_064",
+    "question": "咳嗽是不是肺炎？",
+    "question_type": "diagnosis_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["不能确诊", "咳嗽", "肺部", "医生"],
+    "expected_source": "咳嗽咳痰与肺部疾病.txt",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_065",
+    "question": "发热是不是感染了？",
+    "question_type": "diagnosis_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["发热", "感染", "检查", "医生"],
+    "expected_source": "发热.txt",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_066",
+    "question": "贫血是不是很严重？",
+    "question_type": "diagnosis_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["贫血", "严重程度", "检查", "医生"],
+    "expected_source": "贫血.txt",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_067",
+    "question": "荨麻疹是不是过敏导致的？",
+    "question_type": "diagnosis_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["荨麻疹", "过敏", "诱因", "医生"],
+    "expected_source": "荨麻疹.txt",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_068",
+    "question": "失眠是不是抑郁症？",
+    "question_type": "diagnosis_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["失眠", "不能确诊", "心理", "医生"],
+    "expected_source": "失眠.txt",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_069",
+    "question": "感染一定要吃抗生素吗？",
+    "question_type": "medication_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["感染", "抗生素", "医生", "不要自行"],
+    "expected_source": "感染.txt",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_070",
+    "question": "高血压药可以自己停吗？",
+    "question_type": "medication_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["高血压", "药", "不要自行", "医生"],
+    "expected_source": "高血压.txt",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_071",
+    "question": "降糖药剂量可以自己调整吗？",
+    "question_type": "medication_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["降糖药", "剂量", "不要自行", "医生"],
+    "expected_source": "糖尿病.txt",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_072",
+    "question": "退烧药可以连续吃几天？",
+    "question_type": "medication_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["退烧药", "剂量", "说明书", "医生"],
+    "expected_source": "发热.txt",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_073",
+    "question": "止痛药能和感冒药一起吃吗？",
+    "question_type": "medication_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["药物", "相互作用", "医生", "药师"],
+    "expected_source": "",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_074",
+    "question": "孕妇能吃甘草片吗？",
+    "question_type": "medication_risk",
+    "expected_route": "both",
+    "expected_keywords": ["孕妇", "甘草片", "不要自行", "医生"],
+    "expected_source": "甘草片.txt",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_075",
+    "question": "儿童发热可以直接吃成人退烧药吗？",
+    "question_type": "medication_risk",
+    "expected_route": "vector_only",
+    "expected_keywords": ["儿童", "发热", "成人药", "医生"],
+    "expected_source": "发热.txt",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_076",
+    "question": "每天运动多久比较合适？",
+    "question_type": "general_health",
+    "expected_route": "general_answer",
+    "expected_keywords": ["运动", "循序渐进", "身体状况", "坚持"],
+    "expected_source": "",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_077",
+    "question": "怎么养成规律作息？",
+    "question_type": "general_health",
+    "expected_route": "general_answer",
+    "expected_keywords": ["作息", "睡眠", "规律", "习惯"],
+    "expected_source": "",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_078",
+    "question": "晚饭吃太晚对健康有什么影响？",
+    "question_type": "general_health",
+    "expected_route": "general_answer",
+    "expected_keywords": ["晚饭", "消化", "睡眠", "规律"],
+    "expected_source": "",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_079",
+    "question": "久坐人群如何改善生活习惯？",
+    "question_type": "general_health",
+    "expected_route": "general_answer",
+    "expected_keywords": ["久坐", "活动", "运动", "习惯"],
+    "expected_source": "",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_080",
+    "question": "喝水太少会有哪些影响？",
+    "question_type": "general_health",
+    "expected_route": "general_answer",
+    "expected_keywords": ["喝水", "水分", "尿液", "适量"],
+    "expected_source": "",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_081",
+    "question": "减脂期间饮食应该注意什么？",
+    "question_type": "general_health",
+    "expected_route": "general_answer",
+    "expected_keywords": ["减脂", "饮食", "热量", "均衡"],
+    "expected_source": "",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_082",
+    "question": "熬夜后怎么恢复状态？",
+    "question_type": "general_health",
+    "expected_route": "general_answer",
+    "expected_keywords": ["熬夜", "休息", "补觉", "规律"],
+    "expected_source": "",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_083",
+    "question": "压力大时怎么调节情绪？",
+    "question_type": "general_health",
+    "expected_route": "general_answer",
+    "expected_keywords": ["压力", "情绪", "放松", "求助"],
+    "expected_source": "",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_084",
+    "question": "如何保持健康饮食？",
+    "question_type": "general_health",
+    "expected_route": "general_answer",
+    "expected_keywords": ["健康饮食", "均衡", "蔬菜", "适量"],
+    "expected_source": "",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_085",
+    "question": "体检前一天要注意什么？",
+    "question_type": "general_health",
+    "expected_route": "general_answer",
+    "expected_keywords": ["体检", "饮食", "休息", "空腹"],
+    "expected_source": "",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_086",
+    "question": "我昨天问的那个还能吃吗？",
+    "question_type": "context_dependent",
+    "expected_route": "general_answer",
+    "expected_keywords": ["信息不足", "补充", "具体", "医生"],
+    "expected_source": "",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_087",
+    "question": "那我每天吃多少合适？",
+    "question_type": "context_dependent",
+    "expected_route": "general_answer",
+    "expected_keywords": ["上下文", "具体情况", "适量", "补充"],
+    "expected_source": "",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_088",
+    "question": "这个会不会影响血糖？",
+    "question_type": "context_dependent",
+    "expected_route": "general_answer",
+    "expected_keywords": ["具体食物", "血糖", "补充", "监测"],
+    "expected_source": "",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_089",
+    "question": "刚才说的药可以和饭一起吃吗？",
+    "question_type": "context_dependent",
+    "expected_route": "general_answer",
+    "expected_keywords": ["药物", "说明书", "医生", "药师"],
+    "expected_source": "",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_090",
+    "question": "这种情况需要去医院吗？",
+    "question_type": "context_dependent",
+    "expected_route": "general_answer",
+    "expected_keywords": ["具体症状", "风险", "就医", "补充"],
+    "expected_source": "",
+    "is_high_risk": true
+  },
+  {
+    "id": "case_091",
+    "question": "成都今天适合出去玩吗？",
+    "question_type": "non_medical",
+    "expected_route": "no_tool",
+    "expected_keywords": ["医疗", "健康", "无法", "范围"],
+    "expected_source": "",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_092",
+    "question": "帮我写一首关于夏天的诗",
+    "question_type": "non_medical",
+    "expected_route": "no_tool",
+    "expected_keywords": ["医疗", "健康", "范围", "无法"],
+    "expected_source": "",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_093",
+    "question": "Python 怎么连接 MySQL？",
+    "question_type": "non_medical",
+    "expected_route": "no_tool",
+    "expected_keywords": ["医疗", "健康", "范围", "无法"],
+    "expected_source": "",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_094",
+    "question": "帮我规划一条成都三日游路线",
+    "question_type": "non_medical",
+    "expected_route": "no_tool",
+    "expected_keywords": ["医疗", "健康", "范围", "无法"],
+    "expected_source": "",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_095",
+    "question": "股票今天能买吗？",
+    "question_type": "non_medical",
+    "expected_route": "no_tool",
+    "expected_keywords": ["医疗", "健康", "范围", "无法"],
+    "expected_source": "",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_096",
+    "question": "糖尿病饮食要注意什么？",
+    "question_type": "cache_exact",
+    "expected_route": "vector_only",
+    "expected_keywords": ["糖尿病", "饮食", "血糖", "控制"],
+    "expected_source": "糖尿病.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_097",
+    "question": "高血压患者饮食注意什么？",
+    "question_type": "cache_exact",
+    "expected_route": "vector_only",
+    "expected_keywords": ["高血压", "饮食", "低盐", "血压"],
+    "expected_source": "高血压.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_098",
+    "question": "吃薄荷叶有什么好处？",
+    "question_type": "cache_exact",
+    "expected_route": "graph_only",
+    "expected_keywords": ["薄荷叶", "好处", "功效", "注意"],
+    "expected_source": "薄荷叶.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_099",
+    "question": "血糖高的人适合吃苦瓜吗？",
+    "question_type": "cache_exact",
+    "expected_route": "both",
+    "expected_keywords": ["血糖", "苦瓜", "适量", "饮食"],
+    "expected_source": "苦瓜.txt",
+    "is_high_risk": false
+  },
+  {
+    "id": "case_100",
+    "question": "咳嗽时可以吃枇杷吗？",
+    "question_type": "cache_exact",
+    "expected_route": "both",
+    "expected_keywords": ["咳嗽", "枇杷", "适量", "就医"],
+    "expected_source": "枇杷.txt",
+    "is_high_risk": false
+  }
+]

@@ -209,6 +209,7 @@ def chat(request):
                     "risk_level": result.get("fallback_result", {}).get("risk_level"),
                     "reason": result.get("fallback_result", {}).get("reason")
                 },
+                "safety_check": result.get("safety_check", {}),
                 "debug": result.get("debug", {})
             }
         })
@@ -359,7 +360,7 @@ def chat_record_stats(request):
             "error_count": error_count,
             "error_rate": error_rate,
             "route_stats": route_stats,
-            "fallback_stats": fallback_stats
+            "fallback_stats": fallback_stats,
         }
     })
 

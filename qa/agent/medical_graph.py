@@ -1,7 +1,7 @@
 from typing import TypedDict, List, Dict, Any
 
 from langgraph.graph import StateGraph, END
-
+from qa.services.answer_safety_service import answer_safety_check
 from qa.services.llm_service import LLMService
 from qa.rag.fallback_service import FallbackService
 from qa.mcp.client import MedicalMCPClient
@@ -37,6 +37,9 @@ class MedicalQAState(TypedDict, total=False):
     session_id: str
     request_id: str
     history: List[Dict[str, Any]]
+    safety_check: Dict[str, Any]
+
+
     def _first_matched_keyword(question: str, keywords: List[str]) -> str:
         for word in keywords:
             if word in question:
@@ -377,7 +380,35 @@ def generate_answer(state: MedicalQAState) -> MedicalQAState:
         **state,
         "answer": answer
     }
+    
+def safety_check_answer(state: MedicalQAState) -> MedicalQAState:
+    """
+    生成后安全校验节点。
+    对大模型回答进行轻量规则检查，避免诊断、用药、急症等风险回答失控。
+    """
+    safety_result = answer_safety_check(
+        question=state.get("question", ""),
+        answer=state.get("answer", ""),
+        fallback_result=state.get("fallback_result", {}),
+        references=state.get("references", []),
+    )
 
+    answer = state.get("answer", "")
+
+    # 如果发现风险且有补充提醒，则追加到答案末尾
+    if safety_result.get("extra_notice"):
+        answer = f"{answer}\n\n安全提示：\n{safety_result['extra_notice']}"
+
+    return {
+        **state,
+        "answer": answer,
+        "safety_check": safety_result,
+        "debug": {
+            **state.get("debug", {}),
+            "answer_safety_passed": safety_result.get("passed"),
+            "answer_safety_flags": safety_result.get("risk_flags", []),
+        }
+    }
 
 def build_medical_qa_graph():
     workflow = StateGraph(MedicalQAState)
@@ -388,6 +419,7 @@ def build_medical_qa_graph():
     workflow.add_node("check_fallback", check_fallback)
     workflow.add_node("build_context_and_references", build_context_and_references)
     workflow.add_node("generate_answer", generate_answer)
+    workflow.add_node("safety_check_answer", safety_check_answer)
     workflow.add_node("classify_route", classify_route)
     workflow.add_node("llm_route", llm_route)
     workflow.add_node("generate_general_answer", generate_general_answer)
@@ -424,8 +456,9 @@ def build_medical_qa_graph():
     workflow.add_edge("retrieve_graph", "check_fallback")
     workflow.add_edge("check_fallback", "build_context_and_references")
     workflow.add_edge("build_context_and_references", "generate_answer")
-    workflow.add_edge("generate_answer", END)
-    workflow.add_edge("generate_general_answer", END)
+    workflow.add_edge("generate_answer", "safety_check_answer")
+    workflow.add_edge("safety_check_answer", END)
+    workflow.add_edge("generate_general_answer", "safety_check_answer")
 
     return workflow.compile()
 
